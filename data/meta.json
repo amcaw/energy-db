@@ -1,11 +1,11 @@
 {
- "genere_le": "2026-11-28T14:35:22+00:00",
+ "genere_le": "2026-11-29T14:35:43+00:00",
  "indices": 19,
  "series_quotidiennes": {
   "Epex DAM": {
-   "jours": 2525,
+   "jours": 2526,
    "premier": "2020-01-01",
-   "dernier": "2026-11-29"
+   "dernier": "2026-11-30"
   },
   "TTF DAM": {
    "jours": 440,
@@ -24,7 +24,7 @@
   }
  },
  "valeurs_mensuelles": 858,
- "valeurs_quotidiennes": 3845,
+ "valeurs_quotidiennes": 3846,
  "offres_par_comparateur": {
   "wallonie gaz": 46,
   "bruxelles gaz": 21,

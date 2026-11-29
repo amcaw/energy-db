@@ -1,11 +1,11 @@
 {
  "mois": "2026-11",
- "calcule_le": "2026-11-28T14:32:07+00:00",
+ "calcule_le": "2026-11-29T14:32:15+00:00",
  "series": {
   "Epex DAM trimestriel": {
    "mois": "2026-11",
-   "valeur": 202.8876,
-   "jours": 60,
+   "valeur": 203.1495,
+   "jours": 61,
    "attendus": 92
   }
  }
