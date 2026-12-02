@@ -860,3 +860,11 @@ observed_at,energie,mois,indice,valeur,source,sha256
 2026-11-27T15:36:04+00:00,electricite,2026-11,Epex DAM RLP,239.5339,EPEX day-ahead BE (energy-charts.info) pondere par le profil Synergrid,
 2026-11-27T15:36:04+00:00,electricite,2026-11,Epex DAM SPP,230.8097,EPEX day-ahead BE (energy-charts.info) pondere par le profil Synergrid,
 2026-11-28T14:31:42+00:00,gaz,2026-11,TTF DAM,88.9384,"EEX EGSI TTF Day + Weekend, api.eex-group.com/pub/market-data",
+2026-12-02T00:08:50+00:00,electricite,2026-12,Endex 303,146.22,https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/parametres-indexation/parametres-indexation-electricite/,a72555a28be07d25
+2026-12-02T00:08:50+00:00,electricite,2026-12,Endex 103,170.89,https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/parametres-indexation/parametres-indexation-electricite/,a72555a28be07d25
+2026-12-02T00:08:50+00:00,electricite,2026-12,Endex 101,211.27,https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/parametres-indexation/parametres-indexation-electricite/,a72555a28be07d25
+2026-12-02T00:08:50+00:00,electricite,2026-11,Epex DAM,232.86,https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/parametres-indexation/parametres-indexation-electricite/,a72555a28be07d25
+2026-12-02T00:08:50+00:00,gaz,2026-12,TTF 103 (Heren),75.2818,https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/parametres-indexation/parametres-indexation-gaz/,e6c7ea8d3d04a085
+2026-12-02T00:08:50+00:00,gaz,2026-12,TTF 101 Heren,87.3548,https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/parametres-indexation/parametres-indexation-gaz/,e6c7ea8d3d04a085
+2026-12-02T00:08:50+00:00,gaz,2026-12,ZTP 101,87.754,https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/parametres-indexation/parametres-indexation-gaz/,e6c7ea8d3d04a085
+2026-12-02T00:08:50+00:00,gaz,2026-11,ZTP DAM,89.427,https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/parametres-indexation/parametres-indexation-gaz/,e6c7ea8d3d04a085
