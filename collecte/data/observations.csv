@@ -868,3 +868,5 @@ observed_at,energie,mois,indice,valeur,source,sha256
 2026-12-02T00:08:50+00:00,gaz,2026-12,TTF 101 Heren,87.3548,https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/parametres-indexation/parametres-indexation-gaz/,e6c7ea8d3d04a085
 2026-12-02T00:08:50+00:00,gaz,2026-12,ZTP 101,87.754,https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/parametres-indexation/parametres-indexation-gaz/,e6c7ea8d3d04a085
 2026-12-02T00:08:50+00:00,gaz,2026-11,ZTP DAM,89.427,https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/parametres-indexation/parametres-indexation-gaz/,e6c7ea8d3d04a085
+2026-12-03T05:31:45+00:00,gaz,2026-11,TTF DAM Heren,88.9330,"Luminus, parametres d'indexation (TTFDAHM, ICIS Heren)",a5feb58019c01a1f
+2026-12-03T05:31:45+00:00,gaz,2026-11,TTF DAM RLP Heren,88.6000,"Luminus (TTFDAH RLP M) recoupe avec Eneco (TTFDAW-RLP-M), ICIS Heren",a5feb58019c01a1f

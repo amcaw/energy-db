@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-02T00:18:18+00:00",
+ "genere_le": "2026-12-03T05:36:03+00:00",
  "unite": "EUR/MWh",
  "indices": {
   "Endex 101": {
@@ -340,8 +340,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 225.5951,
-    "jours_connus": 2,
+    "valeur": 304.8102,
+    "jours_connus": 3,
     "jours_total": 31,
     "definitif": false
    }
@@ -375,8 +375,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 231.4173,
-    "jours_connus": 2,
+    "valeur": 318.5284,
+    "jours_connus": 3,
     "jours_total": 31,
     "definitif": false
    }
@@ -410,8 +410,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 221.8796,
-    "jours_connus": 2,
+    "valeur": 316.9173,
+    "jours_connus": 3,
     "jours_total": 31,
     "definitif": false
    }
@@ -512,8 +512,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 203.862,
-    "jours_connus": 63,
+    "valeur": 207.9148,
+    "jours_connus": 64,
     "jours_total": 92,
     "definitif": false,
     "periode": "trimestre"
@@ -744,8 +744,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 84.0765,
-    "jours_connus": 2,
+    "valeur": 84.8767,
+    "jours_connus": 3,
     "jours_total": 31,
     "definitif": false
    }
@@ -759,8 +759,8 @@
    "note": "Moyenne mensuelle des evaluations Heren du TTF, par jour de livraison. Mois en cours approche par l'EGSI (EEX).",
    "source": "parametres d'indexation publies par Luminus (TTFDAHM)",
    "premier_mois": "2024-01",
-   "dernier_mois": "2026-10",
-   "mois_publies": 34,
+   "dernier_mois": "2026-11",
+   "mois_publies": 35,
    "publie": {
     "2024-01": 29.921,
     "2024-02": 25.857,
@@ -795,21 +795,14 @@
     "2026-07": 53.206,
     "2026-08": 61.438,
     "2026-09": 75.449,
-    "2026-10": 86.104
+    "2026-10": 86.104,
+    "2026-11": 88.933
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 84.0765,
-    "jours_connus": 2,
+    "valeur": 84.8767,
+    "jours_connus": 3,
     "jours_total": 31,
-    "definitif": false,
-    "approche": "EEX EGSI TTF Day + Weekend, par jour de livraison"
-   },
-   "estime_precedent": {
-    "mois": "2026-11",
-    "valeur": 88.9384,
-    "jours_connus": 29,
-    "jours_total": 30,
     "definitif": false,
     "approche": "EEX EGSI TTF Day + Weekend, par jour de livraison"
    }
@@ -862,17 +855,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 87.4681,
-    "jours_connus": 61,
-    "jours_total": 92,
-    "definitif": false,
-    "periode": "trimestre",
-    "approche": "EEX EGSI TTF Day + Weekend, par jour de livraison"
-   },
-   "estime_precedent": {
-    "mois": "2026-11",
-    "valeur": 87.4681,
-    "jours_connus": 61,
+    "valeur": 87.4521,
+    "jours_connus": 62,
     "jours_total": 92,
     "definitif": false,
     "periode": "trimestre",
@@ -906,8 +890,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 84.0808,
-    "jours_connus": 2,
+    "valeur": 84.8894,
+    "jours_connus": 3,
     "jours_total": 31,
     "definitif": false
    }
@@ -921,8 +905,8 @@
    "note": "Evaluations Heren ponderees par le profil de consommation gaz Synergrid. Mois en cours approche par l'EGSI pondere.",
    "source": "Luminus (TTFDAH RLP M) recoupe avec Eneco (TTFDAW-RLP-M)",
    "premier_mois": "2024-01",
-   "dernier_mois": "2026-10",
-   "mois_publies": 34,
+   "dernier_mois": "2026-11",
+   "mois_publies": 35,
    "publie": {
     "2024-01": 29.907,
     "2024-02": 25.932,
@@ -957,21 +941,14 @@
     "2026-07": 52.991,
     "2026-08": 61.637,
     "2026-09": 75.301,
-    "2026-10": 88.285
+    "2026-10": 88.285,
+    "2026-11": 88.6
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 84.0808,
-    "jours_connus": 2,
+    "valeur": 84.8894,
+    "jours_connus": 3,
     "jours_total": 31,
-    "definitif": false,
-    "approche": "EEX EGSI TTF Day + Weekend, par jour de livraison"
-   },
-   "estime_precedent": {
-    "mois": "2026-11",
-    "valeur": 88.6602,
-    "jours_connus": 29,
-    "jours_total": 30,
     "definitif": false,
     "approche": "EEX EGSI TTF Day + Weekend, par jour de livraison"
    }
@@ -1176,8 +1153,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 84.9855,
-    "jours_connus": 2,
+    "valeur": 86.0533,
+    "jours_connus": 3,
     "jours_total": 31,
     "definitif": false
    }
@@ -1209,8 +1186,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 84.9855,
-    "jours_connus": 2,
+    "valeur": 86.0533,
+    "jours_connus": 3,
     "jours_total": 31,
     "definitif": false
    }
@@ -1242,8 +1219,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 84.9927,
-    "jours_connus": 2,
+    "valeur": 86.0713,
+    "jours_connus": 3,
     "jours_total": 31,
     "definitif": false
    }
