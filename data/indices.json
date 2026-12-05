@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-04T06:21:12+00:00",
+ "genere_le": "2026-12-05T14:45:59+00:00",
  "unite": "EUR/MWh",
  "indices": {
   "Endex 101": {
@@ -340,8 +340,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 340.5562,
-    "jours_connus": 4,
+    "valeur": 313.3804,
+    "jours_connus": 6,
     "jours_total": 31,
     "definitif": false
    }
@@ -375,8 +375,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 355.3025,
-    "jours_connus": 4,
+    "valeur": 324.6845,
+    "jours_connus": 6,
     "jours_total": 31,
     "definitif": false
    }
@@ -410,8 +410,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 366.3376,
-    "jours_connus": 4,
+    "valeur": 328.8836,
+    "jours_connus": 6,
     "jours_total": 31,
     "definitif": false
    }
@@ -512,8 +512,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 211.6053,
-    "jours_connus": 65,
+    "valeur": 213.0209,
+    "jours_connus": 67,
     "jours_total": 92,
     "definitif": false,
     "periode": "trimestre"
@@ -744,8 +744,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 84.5925,
-    "jours_connus": 4,
+    "valeur": 82.9603,
+    "jours_connus": 7,
     "jours_total": 31,
     "definitif": false
    }
@@ -800,8 +800,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 84.5925,
-    "jours_connus": 4,
+    "valeur": 82.9603,
+    "jours_connus": 7,
     "jours_total": 31,
     "definitif": false,
     "approche": "EEX EGSI TTF Day + Weekend, par jour de livraison"
@@ -855,8 +855,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 87.3932,
-    "jours_connus": 63,
+    "valeur": 87.0928,
+    "jours_connus": 66,
     "jours_total": 92,
     "definitif": false,
     "periode": "trimestre",
@@ -890,8 +890,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 84.6153,
-    "jours_connus": 4,
+    "valeur": 82.9454,
+    "jours_connus": 7,
     "jours_total": 31,
     "definitif": false
    }
@@ -946,8 +946,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 84.6153,
-    "jours_connus": 4,
+    "valeur": 82.9454,
+    "jours_connus": 7,
     "jours_total": 31,
     "definitif": false,
     "approche": "EEX EGSI TTF Day + Weekend, par jour de livraison"
@@ -1153,8 +1153,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 85.4667,
-    "jours_connus": 4,
+    "valeur": 83.56,
+    "jours_connus": 7,
     "jours_total": 31,
     "definitif": false
    }
@@ -1186,8 +1186,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 85.4667,
-    "jours_connus": 4,
+    "valeur": 83.56,
+    "jours_connus": 7,
     "jours_total": 31,
     "definitif": false
    }
@@ -1219,8 +1219,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 85.5075,
-    "jours_connus": 4,
+    "valeur": 83.551,
+    "jours_connus": 7,
     "jours_total": 31,
     "definitif": false
    }

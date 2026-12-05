@@ -1,35 +1,35 @@
 {
- "genere_le": "2026-12-04T06:21:12+00:00",
+ "genere_le": "2026-12-05T14:45:59+00:00",
  "indices": 19,
  "series_quotidiennes": {
   "Epex DAM": {
-   "jours": 2530,
+   "jours": 2532,
    "premier": "2020-01-01",
-   "dernier": "2026-12-04"
+   "dernier": "2026-12-06"
   },
   "TTF DAM": {
-   "jours": 443,
+   "jours": 446,
    "premier": "2025-09-16",
-   "dernier": "2026-12-05"
+   "dernier": "2026-12-08"
   },
   "ZTP DAM": {
-   "jours": 443,
+   "jours": 446,
    "premier": "2025-09-16",
-   "dernier": "2026-12-05"
+   "dernier": "2026-12-08"
   },
   "ZTP DAM EGSI": {
-   "jours": 443,
+   "jours": 446,
    "premier": "2025-09-16",
-   "dernier": "2026-12-05"
+   "dernier": "2026-12-08"
   }
  },
  "valeurs_mensuelles": 868,
- "valeurs_quotidiennes": 3859,
+ "valeurs_quotidiennes": 3870,
  "offres_par_comparateur": {
   "wallonie gaz": 46,
-  "bruxelles gaz": 21,
-  "wallonie electricite": 52,
-  "bruxelles electricite": 29
+  "bruxelles gaz": 17,
+  "wallonie electricite": 51,
+  "bruxelles electricite": 19
  },
  "fichiers": [
   "indices.json",
