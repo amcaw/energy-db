@@ -1,13 +1,13 @@
 {
  "mois": "2026-12",
- "jours_connus": 8,
- "TTF DAM Heren trimestriel": 86.9462,
+ "jours_connus": 9,
+ "TTF DAM Heren trimestriel": 86.8288,
  "trimestre": {
-  "jours_connus": 67,
+  "jours_connus": 68,
   "jours_total": 92
  },
- "TTF DAM Heren": 82.2491,
- "TTF DAM RLP Heren": 82.2015,
+ "TTF DAM Heren": 81.8843,
+ "TTF DAM RLP Heren": 81.8241,
  "base": "EEX EGSI TTF Day + Weekend, par jour de livraison",
- "calcule_le": "2026-12-08T17:05:13+00:00"
+ "calcule_le": "2026-12-09T19:20:54+00:00"
 }
