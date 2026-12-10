@@ -1,23 +1,23 @@
 {
  "mois": "2026-12",
- "calcule_le": "2026-12-09T19:20:54+00:00",
+ "calcule_le": "2026-12-10T21:16:24+00:00",
  "series": {
   "ZTP DAM RLP": {
    "mois": "2026-12",
-   "valeur": 82.3178,
-   "jours": 9,
+   "valeur": 81.2079,
+   "jours": 11,
    "attendus": 31
   },
   "TTF DAM RLP": {
    "mois": "2026-12",
-   "valeur": 81.8241,
-   "jours": 9,
+   "valeur": 80.9284,
+   "jours": 11,
    "attendus": 31
   },
   "Epex DAM trimestriel": {
    "mois": "2026-12",
-   "valeur": 215.0992,
-   "jours": 71,
+   "valeur": 214.616,
+   "jours": 72,
    "attendus": 92
   }
  }
