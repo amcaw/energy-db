@@ -1,0 +1,2570 @@
+{
+ "date": "2026-12-11",
+ "releve_le": "2026-12-11T22:23:31+00:00",
+ "source": "Comparateur officiel de la CWaPE (compacwape.be), simulations publiques",
+ "localite": "1300 Wavre (Limal)",
+ "kwh_reference": 3500,
+ "offres": [
+  {
+   "id": 278,
+   "fournisseur": "BOLT",
+   "produit": "Bolt Variable",
+   "type": "variable",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2023-12-31",
+   "fin": null,
+   "formule": "Belpex * 1,1680 + 16,9000",
+   "parametre": "168,64943",
+   "fiche": "https://files.boltenergie.be/pricelists/var/bolt_res_el_fr_14.pdf",
+   "conditions_generales": "https://www.boltenergie.be/fr/termes-et-conditions",
+   "redevance": 107.88,
+   "prix_kwh": 22.6734,
+   "certificats_verts": 3.0316,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "approche",
+    "raison": "la formule cite Epex DAM, mais le paramètre du comparateur est celui de Epex DAM RLP"
+   },
+   "decodage": {
+    "coefficient": 1.168,
+    "unite_terme": "€/MWh",
+    "constante": 16.9,
+    "unite_constante": "€/MWh",
+    "pente_ckwh": 0.1168,
+    "constante_ckwh_htva": 1.69,
+    "parametre_vreg": 168.64943
+   },
+   "bihoraire": {
+    "prix_jour": 22.6734,
+    "prix_nuit": 22.6734,
+    "redevance": 107.88,
+    "certificats_verts": 3.0316,
+    "decodage_jour": {
+     "coefficient": 1.168,
+     "unite_terme": "€/MWh",
+     "constante": 16.9,
+     "unite_constante": "€/MWh",
+     "pente_ckwh": 0.1168,
+     "constante_ckwh_htva": 1.69,
+     "parametre_vreg": 168.64943
+    },
+    "decodage_nuit": {
+     "coefficient": 1.168,
+     "unite_terme": "€/MWh",
+     "constante": 16.9,
+     "unite_constante": "€/MWh",
+     "pente_ckwh": 0.1168,
+     "constante_ckwh_htva": 1.69,
+     "parametre_vreg": 168.64943
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 499,
+   "fournisseur": "BOLT",
+   "produit": "Plenty Fix",
+   "type": "fixe",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2026-06-30",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://files.boltenergie.be/pricelists/fix/plenty_fix_res_el_fr_202612.pdf",
+   "conditions_generales": "https://www.boltenergie.be/fr/termes-et-conditions",
+   "redevance": 47.88,
+   "prix_kwh": 24.0832,
+   "certificats_verts": 3.0316,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 24.0832,
+    "prix_nuit": 24.0832,
+    "redevance": 47.88,
+    "certificats_verts": 3.0316,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 361,
+   "fournisseur": "BOLT",
+   "produit": "Plenty Variabel",
+   "type": "variable",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2025-05-12",
+   "fin": null,
+   "formule": "Belpex * 1,1680 + 16,900",
+   "parametre": "168,64943",
+   "fiche": "https://files.boltenergie.be/pricelists/var/plenty_res_el_fr_14.pdf",
+   "conditions_generales": "https://www.boltenergie.be/fr/termes-et-conditions",
+   "redevance": 47.88,
+   "prix_kwh": 22.6734,
+   "certificats_verts": 3.0316,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "approche",
+    "raison": "la formule cite Epex DAM, mais le paramètre du comparateur est celui de Epex DAM RLP"
+   },
+   "decodage": {
+    "coefficient": 1.168,
+    "unite_terme": "€/MWh",
+    "constante": 16.9,
+    "unite_constante": "€/MWh",
+    "pente_ckwh": 0.1168,
+    "constante_ckwh_htva": 1.69,
+    "parametre_vreg": 168.64943
+   },
+   "bihoraire": {
+    "prix_jour": 22.6734,
+    "prix_nuit": 22.6734,
+    "redevance": 47.88,
+    "certificats_verts": 3.0316,
+    "decodage_jour": {
+     "coefficient": 1.168,
+     "unite_terme": "€/MWh",
+     "constante": 16.9,
+     "unite_constante": "€/MWh",
+     "pente_ckwh": 0.1168,
+     "constante_ckwh_htva": 1.69,
+     "parametre_vreg": 168.64943
+    },
+    "decodage_nuit": {
+     "coefficient": 1.168,
+     "unite_terme": "€/MWh",
+     "constante": 16.9,
+     "unite_constante": "€/MWh",
+     "pente_ckwh": 0.1168,
+     "constante_ckwh_htva": 1.69,
+     "parametre_vreg": 168.64943
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 459,
+   "fournisseur": "COCITER",
+   "produit": "Dynamic tariff",
+   "type": "dynamique",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2026-02-28",
+   "fin": null,
+   "formule": "0,103 x QUARTER HOURLY BELPEX + 3,0 (€c/kWh)",
+   "parametre": null,
+   "fiche": "https://www.cociter.be/carte-tarifaire-dyn/",
+   "conditions_generales": null,
+   "redevance": 53.0,
+   "prix_kwh": 21.650011,
+   "certificats_verts": 2.968,
+   "tranches": false,
+   "compteur_intelligent": true,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 59,
+   "fournisseur": "COCITER",
+   "produit": "Energie Variable",
+   "type": "variable",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2023-04-30",
+   "fin": null,
+   "formule": "Monohoraire (htva) : 5 + 0,075 x BELIX Bihoraire heures pleines (htva) : 5 + 0,085 x BELIX Bihoraire heures creuses et exclusif nuit (htva) : 5 + 0,065 x BELIX",
+   "parametre": "Prix variable avec variation mensuelle calculé sur base du VTEST pour l'estimation (valeur pour décembre 2026 : 162,40221€/MWh) - la carte tarifaire et le prix réellement payé sont calculés via le BELIX.",
+   "fiche": "https://www.cociter.be/carte-tarifaire/",
+   "conditions_generales": null,
+   "redevance": 53.0,
+   "prix_kwh": 18.211012,
+   "certificats_verts": 2.968,
+   "tranches": false,
+   "rattachement": {
+    "indice": null,
+    "statut": "inconnu",
+    "raison": "indice propre au fournisseur, non publié"
+   },
+   "decodage": {
+    "coefficient": 0.075,
+    "unite_terme": "c€/kWh",
+    "constante": 5.0,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.075,
+    "constante_ckwh_htva": 5.0,
+    "parametre_vreg": 162.40221
+   },
+   "bihoraire": {
+    "prix_jour": 19.932452,
+    "prix_nuit": 16.489466,
+    "redevance": 53.0,
+    "certificats_verts": 2.968,
+    "decodage_jour": {
+     "coefficient": 0.085,
+     "unite_terme": "c€/kWh",
+     "constante": 5.0,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.085,
+     "constante_ckwh_htva": 5.0,
+     "parametre_vreg": 162.40221
+    },
+    "decodage_nuit": {
+     "coefficient": 0.065,
+     "unite_terme": "c€/kWh",
+     "constante": 5.0,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.065,
+     "constante_ckwh_htva": 5.0,
+     "parametre_vreg": 162.40221
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 532,
+   "fournisseur": "ENECO",
+   "produit": "Eneco Soleil & Vent Dynamic",
+   "type": "dynamique",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2026-09-30",
+   "fin": null,
+   "formule": "(0,102 x Belpex-H + 1,027 ) x 1,06",
+   "parametre": null,
+   "fiche": "https://cdn.eneco.be/downloads/fr/general/tk/BC_032_012612_FR_ENECO_POWER_DYNAMIC.pdf",
+   "conditions_generales": "https://cdn.eneco.be/downloads/fr/general/vw/conditions-g%C3%A9n%C3%A9rales.pdf",
+   "redevance": 100.0,
+   "prix_kwh": 19.380072,
+   "certificats_verts": 3.345911,
+   "tranches": false,
+   "compteur_intelligent": true,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 528,
+   "fournisseur": "ENECO",
+   "produit": "Eneco Soleil & Vent Fix One",
+   "type": "fixe",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2026-09-30",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://cdn.eneco.be/downloads/fr/general/tk/BC_032_012612_FR_ENECO_POWER_FIX_ONE.pdf",
+   "conditions_generales": "https://cdn.eneco.be/downloads/fr/general/vw/conditions-g%C3%A9n%C3%A9rales.pdf",
+   "redevance": 65.0,
+   "prix_kwh": 22.799448,
+   "certificats_verts": 3.345911,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 25.823901,
+    "prix_nuit": 20.15728,
+    "redevance": 65.0,
+    "certificats_verts": 3.345911,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 504,
+   "fournisseur": "ENECO",
+   "produit": "Eneco Soleil & Vent Flex One",
+   "type": "variable",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2026-08-31",
+   "fin": null,
+   "formule": "(0,102 x Belpex-RLP-M + 1,709) x 1,06",
+   "parametre": "Belpex-RLP-M (168,64943)",
+   "fiche": "https://cdn.eneco.be/downloads/fr/general/tk/BC_032_012612_FR_ENECO_POWER_FLEX_ONE.pdf",
+   "conditions_generales": "https://cdn.eneco.be/downloads/fr/general/vw/conditions-g%C3%A9n%C3%A9rales.pdf",
+   "redevance": 65.0,
+   "prix_kwh": 20.045916,
+   "certificats_verts": 3.345911,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 0.102,
+    "unite_terme": "c€/kWh",
+    "constante": 1.709,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.102,
+    "constante_ckwh_htva": 1.709,
+    "parametre_vreg": 168.64943
+   },
+   "bihoraire": {
+    "prix_jour": 20.045916,
+    "prix_nuit": 20.045916,
+    "redevance": 65.0,
+    "certificats_verts": 3.345911,
+    "decodage_jour": {
+     "coefficient": 0.102,
+     "unite_terme": "c€/kWh",
+     "constante": 1.709,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.102,
+     "constante_ckwh_htva": 1.709,
+     "parametre_vreg": 168.64943
+    },
+    "decodage_nuit": {
+     "coefficient": 0.102,
+     "unite_terme": "c€/kWh",
+     "constante": 1.709,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.102,
+     "constante_ckwh_htva": 1.709,
+     "parametre_vreg": 168.64943
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 8,
+   "fournisseur": "ENECO",
+   "produit": "Eneco Soleil & vent Flex",
+   "type": "variable",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2023-04-30",
+   "fin": null,
+   "formule": "(0,102 x Belpex-RLP-M + 3,055) x 1,06",
+   "parametre": "Belpex-RLP-M (168,64943)",
+   "fiche": "https://cdn.eneco.be/downloads/fr/general/tk/BC_032_012612_FR_ENECO_POWER_FLEX.pdf",
+   "conditions_generales": "https://cdn.eneco.be/downloads/fr/general/vw/conditions-g%C3%A9n%C3%A9rales.pdf",
+   "redevance": 65.0,
+   "prix_kwh": 21.472676,
+   "certificats_verts": 3.345911,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 0.102,
+    "unite_terme": "c€/kWh",
+    "constante": 3.055,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.102,
+    "constante_ckwh_htva": 3.055,
+    "parametre_vreg": 168.64943
+   },
+   "bihoraire": {
+    "prix_jour": 21.472676,
+    "prix_nuit": 21.472676,
+    "redevance": 65.0,
+    "certificats_verts": 3.345911,
+    "decodage_jour": {
+     "coefficient": 0.102,
+     "unite_terme": "c€/kWh",
+     "constante": 3.055,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.102,
+     "constante_ckwh_htva": 3.055,
+     "parametre_vreg": 168.64943
+    },
+    "decodage_nuit": {
+     "coefficient": 0.102,
+     "unite_terme": "c€/kWh",
+     "constante": 3.055,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.102,
+     "constante_ckwh_htva": 3.055,
+     "parametre_vreg": 168.64943
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 312,
+   "fournisseur": "ENGIE",
+   "produit": "BASIC Online",
+   "type": "variable",
+   "duree": 2,
+   "en_ligne": true,
+   "debut": "2025-01-01",
+   "fin": null,
+   "formule": "- Tarif normal = 1,4708 + (0,1173 x EPEXDAM) - Tarif bihoraire heures pleines = 1,4708 + (0,1287 x EPEXDAM) - Tarif bihoraire heures creuses = 1,4708 + (0,0994 x EPEXDAM) - Tarif exclusif nuit = 1,4708 + (0,0994 x EPEXDAM)",
+   "parametre": "162,40221",
+   "fiche": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_BASIC_ONLINE_R_GREY_C_I_24_W_F&monthOffset=0&segment=R&language=F",
+   "conditions_generales": "https://www.engie-electrabel.be/fr/particulier/prices-and-conditions",
+   "redevance": 20.0022,
+   "prix_kwh": 21.75226,
+   "certificats_verts": 3.18,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM",
+    "statut": "exact",
+    "raison": "vérifié contre Engie, Luminus et Mega"
+   },
+   "decodage": {
+    "coefficient": 0.1173,
+    "unite_terme": "c€/kWh",
+    "constante": 1.4708,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.1173,
+    "constante_ckwh_htva": 1.4708,
+    "parametre_vreg": 162.40221
+   },
+   "bihoraire": {
+    "prix_jour": 23.71432,
+    "prix_nuit": 18.67084,
+    "redevance": 20.0022,
+    "certificats_verts": 3.18,
+    "decodage_jour": {
+     "coefficient": 0.1287,
+     "unite_terme": "c€/kWh",
+     "constante": 1.4708,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.1287,
+     "constante_ckwh_htva": 1.4708,
+     "parametre_vreg": 162.40221
+    },
+    "decodage_nuit": {
+     "coefficient": 0.0994,
+     "unite_terme": "c€/kWh",
+     "constante": 1.4708,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.0994,
+     "constante_ckwh_htva": 1.4708,
+     "parametre_vreg": 162.40221
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 7,
+   "fournisseur": "ENGIE",
+   "produit": "DIRECT - Online 100% Green",
+   "type": "variable",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2023-04-30",
+   "fin": null,
+   "formule": "- Tarif normal = 1,9029 + (0,1176 x EPEXDAM) - Tarif bihoraire heures pleines = 1,8529 + (0,1289 x EPEXDAM) - Tarif bihoraire heures creuses = 1,9039 + (0,0996 x EPEXDAM) - Tarif exclusif nuit = 1,9039 + (0,0996 x EPEXDAM)",
+   "parametre": "162,40221",
+   "fiche": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_DIRECT_ONLINE_R_GREEN_C_I_12_W_F&monthOffset=0&segment=R&language=F",
+   "conditions_generales": "https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/",
+   "redevance": 29.998,
+   "prix_kwh": 22.26106,
+   "certificats_verts": 3.18,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM",
+    "statut": "exact",
+    "raison": "vérifié contre Engie, Luminus et Mega"
+   },
+   "decodage": {
+    "coefficient": 0.1176,
+    "unite_terme": "c€/kWh",
+    "constante": 1.9029,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.1176,
+    "constante_ckwh_htva": 1.9029,
+    "parametre_vreg": 162.40221
+   },
+   "bihoraire": {
+    "prix_jour": 24.15422,
+    "prix_nuit": 19.16374,
+    "redevance": 29.998,
+    "certificats_verts": 3.18,
+    "decodage_jour": {
+     "coefficient": 0.1289,
+     "unite_terme": "c€/kWh",
+     "constante": 1.8529,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.1289,
+     "constante_ckwh_htva": 1.8529,
+     "parametre_vreg": 162.40221
+    },
+    "decodage_nuit": {
+     "coefficient": 0.0996,
+     "unite_terme": "c€/kWh",
+     "constante": 1.9039,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.0996,
+     "constante_ckwh_htva": 1.9039,
+     "parametre_vreg": 162.40221
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 393,
+   "fournisseur": "ENGIE",
+   "produit": "DYNAMIC",
+   "type": "dynamique",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2025-09-30",
+   "fin": null,
+   "formule": "- Tarif normal = 0,7134 + (0,1039 x ESPOT_15) - Tarif bihoraire heures pleines = 0,7134 + (0,1039 x ESPOT_15) - Tarif bihoraire heures creuses = 0,7134 + (0,1039 x ESPOT_15) - Tarif exclusif nuit = 0,7134 + (0,1039 x ESPOT_15)",
+   "parametre": null,
+   "fiche": "https://www.engie.be/api/engie/be/ms_1/pricing/v1/public/pricesAndConditionsPDF?document=E_DYNAMIC_R_GREY_C_I_12_W_F&monthOffset=0&segment=R&language=F",
+   "conditions_generales": "https://www.engie-electrabel.be/fr/particulier/prices-and-conditions",
+   "redevance": 100.7,
+   "prix_kwh": 19.388509,
+   "certificats_verts": 3.18,
+   "tranches": false,
+   "compteur_intelligent": true,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 394,
+   "fournisseur": "ENGIE",
+   "produit": "DYNAMIC - 100% Green",
+   "type": "dynamique",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2025-09-30",
+   "fin": null,
+   "formule": "- Tarif normal = 1,7134 + (0,1039 x ESPOT_15) - Tarif bihoraire heures pleines = 1,7134 + (0,1039 x ESPOT_15) - Tarif bihoraire heures creuses = 1,7134 + (0,1039 x ESPOT_15) - Tarif exclusif nuit = 1,7134 + (0,1039 x ESPOT_15)",
+   "parametre": null,
+   "fiche": "https://www.engie.be/api/engie/be/ms_1/pricing/v1/public/pricesAndConditionsPDF?document=E_DYNAMIC_R_GREY_C_I_12_W_F&monthOffset=0&segment=R&language=F",
+   "conditions_generales": "https://www.engie-electrabel.be/fr/particulier/prices-and-conditions",
+   "redevance": 100.7,
+   "prix_kwh": 20.448118,
+   "certificats_verts": 3.18,
+   "tranches": false,
+   "compteur_intelligent": true,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 3,
+   "fournisseur": "ENGIE",
+   "produit": "EASY  - 100% Green",
+   "type": "variable",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2023-04-30",
+   "fin": null,
+   "formule": "- Tarif normal = 2,7481 + (0,1175 x ENDEX101) - Tarif bihoraire heures pleines = 2,6581 + (0,1290 x ENDEX101) - Tarif bihoraire heures creuses = 2,7541 + (0,0995 x ENDEX101) - Tarif exclusif nuit = 2,7541 + (0,0995 x ENDEX101)",
+   "parametre": "161,12885",
+   "fiche": "https://www.engie.be/api/engie/be/ms_1/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_R_GREEN_C_I_12_W_F&monthOffset=0&segment=R&language=F",
+   "conditions_generales": "https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/",
+   "redevance": 64.9992,
+   "prix_kwh": 22.98186,
+   "certificats_verts": 3.18,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Endex 101",
+    "statut": "exact",
+    "raison": "valeur publiée par Engie"
+   },
+   "decodage": {
+    "coefficient": 0.1175,
+    "unite_terme": "c€/kWh",
+    "constante": 2.7481,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.1175,
+    "constante_ckwh_htva": 2.7481,
+    "parametre_vreg": 161.12885
+   },
+   "bihoraire": {
+    "prix_jour": 24.85064,
+    "prix_nuit": 19.91316,
+    "redevance": 64.9992,
+    "certificats_verts": 3.18,
+    "decodage_jour": {
+     "coefficient": 0.129,
+     "unite_terme": "c€/kWh",
+     "constante": 2.6581,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.129,
+     "constante_ckwh_htva": 2.6581,
+     "parametre_vreg": 161.12885
+    },
+    "decodage_nuit": {
+     "coefficient": 0.0995,
+     "unite_terme": "c€/kWh",
+     "constante": 2.7541,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.0995,
+     "constante_ckwh_htva": 2.7541,
+     "parametre_vreg": 161.12885
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 1,
+   "fournisseur": "ENGIE",
+   "produit": "EASY - 100% Green",
+   "type": "fixe",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2023-04-30",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://www.engie.be/api/engie/be/ms_1/pricing/v1/public/pricesAndConditionsPDF?document=E_EASY_R_GREEN_C_F_12_W_F&monthOffset=0&segment=R&language=F",
+   "conditions_generales": "https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/",
+   "redevance": 68.9954,
+   "prix_kwh": 22.96066,
+   "certificats_verts": 3.18,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 24.91106,
+    "prix_nuit": 19.99266,
+    "redevance": 68.9954,
+    "certificats_verts": 3.18,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 366,
+   "fournisseur": "ENGIE",
+   "produit": "EMPOWER",
+   "type": "variable",
+   "duree": 0,
+   "en_ligne": true,
+   "debut": "2025-05-31",
+   "fin": null,
+   "formule": "- Tarif normal = 1,7569 + (0,1176 x EPEXDAM) - Tarif bihoraire heures pleines = 2,1069 + (0,1289 x EPEXDAM) - Tarif bihoraire heures creuses = 1,4013 + (0,0976 x EPEXDAM) - Tarif exclusif nuit = 1,9295 + (0,0994 x EPEXDAM)",
+   "parametre": "162,40221",
+   "fiche": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPOWER_R_GREEN_C_I_00_W_F&monthOffset=0&segment=R&language=F",
+   "conditions_generales": "https://www.engie-electrabel.be/fr/particulier/prices-and-conditions",
+   "redevance": 90.0046,
+   "prix_kwh": 22.1063,
+   "certificats_verts": 3.18,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM",
+    "statut": "exact",
+    "raison": "vérifié contre Engie, Luminus et Mega"
+   },
+   "decodage": {
+    "coefficient": 0.1176,
+    "unite_terme": "c€/kWh",
+    "constante": 1.7569,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.1176,
+    "constante_ckwh_htva": 1.7569,
+    "parametre_vreg": 162.40221
+   },
+   "bihoraire": {
+    "prix_jour": 24.42346,
+    "prix_nuit": 18.28712,
+    "redevance": 90.0046,
+    "certificats_verts": 3.18,
+    "decodage_jour": {
+     "coefficient": 0.1289,
+     "unite_terme": "c€/kWh",
+     "constante": 2.1069,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.1289,
+     "constante_ckwh_htva": 2.1069,
+     "parametre_vreg": 162.40221
+    },
+    "decodage_nuit": {
+     "coefficient": 0.0976,
+     "unite_terme": "c€/kWh",
+     "constante": 1.4013,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.0976,
+     "constante_ckwh_htva": 1.4013,
+     "parametre_vreg": 162.40221
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 368,
+   "fournisseur": "ENGIE",
+   "produit": "EMPOWER",
+   "type": "fixe",
+   "duree": 0,
+   "en_ligne": true,
+   "debut": "2025-05-31",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPOWER_R_GREEN_C_F_00_W_D&monthOffset=0&segment=R&language=D",
+   "conditions_generales": "https://www.engie-electrabel.be/fr/particulier/prices-and-conditions",
+   "redevance": 90.0046,
+   "prix_kwh": 22.10312,
+   "certificats_verts": 3.18,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 24.60472,
+    "prix_nuit": 18.03908,
+    "redevance": 90.0046,
+    "certificats_verts": 3.18,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 407,
+   "fournisseur": "ENGIE",
+   "produit": "EMPOWER with Flextime",
+   "type": "variable",
+   "duree": 0,
+   "en_ligne": true,
+   "debut": "2025-09-30",
+   "fin": null,
+   "formule": "- Tarif Flextime heures pleines = 2,5226 + (0,1441 x EPEXDAM) - Tarif Flextime heures creuses = 1,8776 + (0,1063 x EPEXDAM) - Tarif Flextime super-creuses = 0,8976 + (0,0845 x EPEXDAM)",
+   "parametre": "162,40221",
+   "fiche": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_EMPOWER_R_GREEN_C_I_00_W_F&monthOffset=0&segment=R&language=F",
+   "conditions_generales": "https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/",
+   "redevance": 90.0046,
+   "prix_kwh": 21.19136,
+   "certificats_verts": 3.18,
+   "tranches": false,
+   "compteur_intelligent": true,
+   "rattachement": {
+    "indice": "Epex DAM",
+    "statut": "exact",
+    "raison": "vérifié contre Engie, Luminus et Mega"
+   },
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 5,
+   "fournisseur": "ENGIE",
+   "produit": "FLOW - 100% Green",
+   "type": "variable",
+   "duree": 2,
+   "en_ligne": true,
+   "debut": "2023-04-30",
+   "fin": null,
+   "formule": "- Tarif normal = 1,9565 + (0,1173 x EPEXDAM) - Tarif bihoraire heures pleines = 2,0025 + (0,1287 x EPEXDAM) - Tarif bihoraire heures creuses = 1,9295 + (0,0994 x EPEXDAM) - Tarif exclusif nuit = 1,9295 + (0,0994 x EPEXDAM)",
+   "parametre": "162,40221",
+   "fiche": "https://www.engie.be/api/engie/be/ms/pricing/v1/public/pricesAndConditionsPDF?document=E_FLOW_R_GREEN_C_I_24_W_F&monthOffset=0&segment=R&language=F",
+   "conditions_generales": "https://www.engie.be/fr/energie/electricite-gaz/prix-conditions/",
+   "redevance": 58.9996,
+   "prix_kwh": 22.26636,
+   "certificats_verts": 3.18,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM",
+    "statut": "exact",
+    "raison": "vérifié contre Engie, Luminus et Mega"
+   },
+   "decodage": {
+    "coefficient": 0.1173,
+    "unite_terme": "c€/kWh",
+    "constante": 1.9565,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.1173,
+    "constante_ckwh_htva": 1.9565,
+    "parametre_vreg": 162.40221
+   },
+   "bihoraire": {
+    "prix_jour": 24.27824,
+    "prix_nuit": 19.15632,
+    "redevance": 58.9996,
+    "certificats_verts": 3.18,
+    "decodage_jour": {
+     "coefficient": 0.1287,
+     "unite_terme": "c€/kWh",
+     "constante": 2.0025,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.1287,
+     "constante_ckwh_htva": 2.0025,
+     "parametre_vreg": 162.40221
+    },
+    "decodage_nuit": {
+     "coefficient": 0.0994,
+     "unite_terme": "c€/kWh",
+     "constante": 1.9295,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.0994,
+     "constante_ckwh_htva": 1.9295,
+     "parametre_vreg": 162.40221
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 381,
+   "fournisseur": "Ecofix Gas & Power",
+   "produit": "Flexy",
+   "type": "variable",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2025-09-30",
+   "fin": null,
+   "formule": "(BELPEX-RLP-M * 0,1020) + 1,2000",
+   "parametre": "Belpex-RLP-M 168,65 €",
+   "fiche": "https://portal.ecofixgp.be/docs/prices/current/WAL_EL_Ecofix_Flexy_FR.pdf",
+   "conditions_generales": "https://www.ecofixgp.be/fr/algemene-voorwaarden",
+   "redevance": 59.996,
+   "prix_kwh": 19.504,
+   "certificats_verts": 3.0528,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 0.102,
+    "unite_terme": "c€/kWh",
+    "constante": 1.2,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.102,
+    "constante_ckwh_htva": 1.2,
+    "parametre_vreg": 168.65
+   },
+   "bihoraire": {
+    "prix_jour": 19.504,
+    "prix_nuit": 19.504,
+    "redevance": 59.996,
+    "certificats_verts": 3.0528,
+    "decodage_jour": {
+     "coefficient": 0.102,
+     "unite_terme": "c€/kWh",
+     "constante": 1.2,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.102,
+     "constante_ckwh_htva": 1.2,
+     "parametre_vreg": 168.65
+    },
+    "decodage_nuit": {
+     "coefficient": 0.102,
+     "unite_terme": "c€/kWh",
+     "constante": 1.2,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.102,
+     "constante_ckwh_htva": 1.2,
+     "parametre_vreg": 168.65
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 383,
+   "fournisseur": "Ecofix Gas & Power",
+   "produit": "Flexy Online",
+   "type": "variable",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2025-09-30",
+   "fin": null,
+   "formule": "(BELPEX-RLP-M * 0,1010) + 0,74",
+   "parametre": "BELPEX-RLP-M 168,65 €",
+   "fiche": "https://portal.ecofixgp.be/docs/prices/current/WAL_EL_Ecofix_Flexy_Online_FR.pdf",
+   "conditions_generales": "https://www.ecofixgp.be/fr/algemene-voorwaarden",
+   "redevance": 9.9958,
+   "prix_kwh": 18.8362,
+   "certificats_verts": 3.0528,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 0.101,
+    "unite_terme": "c€/kWh",
+    "constante": 0.74,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.101,
+    "constante_ckwh_htva": 0.74,
+    "parametre_vreg": 168.65
+   },
+   "bihoraire": {
+    "prix_jour": 18.8362,
+    "prix_nuit": 18.8362,
+    "redevance": 9.9958,
+    "certificats_verts": 3.0528,
+    "decodage_jour": {
+     "coefficient": 0.101,
+     "unite_terme": "c€/kWh",
+     "constante": 0.74,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.101,
+     "constante_ckwh_htva": 0.74,
+     "parametre_vreg": 168.65
+    },
+    "decodage_nuit": {
+     "coefficient": 0.101,
+     "unite_terme": "c€/kWh",
+     "constante": 0.74,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.101,
+     "constante_ckwh_htva": 0.74,
+     "parametre_vreg": 168.65
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 385,
+   "fournisseur": "Ecofix Gas & Power",
+   "produit": "Motion",
+   "type": "dynamique",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2025-09-30",
+   "fin": null,
+   "formule": "(0,1000 x Belpex 15M) + 1,1020",
+   "parametre": null,
+   "fiche": "https://portal.ecofixgp.be/docs/prices/current/WAL_EL_Ecofix_Motion_FR.pdf",
+   "conditions_generales": "https://www.ecofixgp.be/fr/algemene-voorwaarden",
+   "redevance": 59.996,
+   "prix_kwh": 19.100879,
+   "certificats_verts": 3.0528,
+   "tranches": false,
+   "compteur_intelligent": true,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 386,
+   "fournisseur": "Ecofix Gas & Power",
+   "produit": "Motion Online",
+   "type": "dynamique",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2025-09-30",
+   "fin": null,
+   "formule": "(0,1010 x Belpex 15M) + 0,74",
+   "parametre": null,
+   "fiche": "https://portal.ecofixgp.be/docs/prices/current/WAL_EL_Ecofix_Motion_Online_FR.pdf",
+   "conditions_generales": "https://www.ecofixgp.be/fr/algemene-voorwaarden",
+   "redevance": 9.9958,
+   "prix_kwh": 18.896632,
+   "certificats_verts": 3.0528,
+   "tranches": false,
+   "compteur_intelligent": true,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 534,
+   "fournisseur": "EnergyVision",
+   "produit": "Low-cost energy 3 year fixed",
+   "type": "fixe",
+   "duree": 3,
+   "en_ligne": true,
+   "debut": "2026-10-31",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://www.energyvision.be/sites/default/files/2026-11/EV-1226-GS3JV-WAL-fr.pdf",
+   "conditions_generales": "https://www.energyvision.be/fr-be/conditions",
+   "redevance": 95.0,
+   "prix_kwh": 18.399999,
+   "certificats_verts": 2.9998,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 18.399999,
+    "prix_nuit": 18.399999,
+    "redevance": 95.0,
+    "certificats_verts": 2.9998,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 535,
+   "fournisseur": "EnergyVision",
+   "produit": "Low-cost energy 5 year fixed",
+   "type": "fixe",
+   "duree": 5,
+   "en_ligne": true,
+   "debut": "2026-10-31",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://www.energyvision.be/sites/default/files/2026-11/EV-1226-GS5JV-WAL-fr.pdf",
+   "conditions_generales": "https://www.energyvision.be/fr-be/conditions",
+   "redevance": 95.0,
+   "prix_kwh": 16.900004,
+   "certificats_verts": 2.9998,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 16.900004,
+    "prix_nuit": 16.900004,
+    "redevance": 95.0,
+    "certificats_verts": 2.9998,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 452,
+   "fournisseur": "EnergyVision",
+   "produit": "Low-cost energy with 1,800 kWh at a fixed rate",
+   "type": "variable",
+   "duree": 0,
+   "en_ligne": true,
+   "debut": "2026-02-28",
+   "fin": null,
+   "formule": "<= 1800 kWh : fixed price / prix fixe / vaste prijs >1800 kWh : 1,12 x Belpex-RLP-M + 20 EUR/MWh",
+   "parametre": "168,64943",
+   "fiche": "https://www.energyvision.be/sites/default/files/2026-11/EV-1226-GS1800V-WAL-fr.pdf",
+   "conditions_generales": "https://www.energyvision.be/fr-be/conditions",
+   "redevance": 70.0,
+   "prix_kwh": 17.29708,
+   "certificats_verts": 2.9998,
+   "tranches": true,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "approche",
+    "raison": "EnergyVision pondère avec le profil des seuls gestionnaires flamands, la série avec celui de tous les gestionnaires belges"
+   },
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 221,
+   "fournisseur": "LUMINUS",
+   "produit": "BasicFix Online",
+   "type": "fixe",
+   "duree": 2,
+   "en_ligne": true,
+   "debut": "2023-06-30",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://www.luminus.be/api-next/get-pricelist?documentSlug=basicfix&energyType=electricity&language=fr&tabValue=Wallonia",
+   "conditions_generales": "https://www.luminus.be/-/media/general/documents/generalterms/res_generalconditions_fr.pdf",
+   "redevance": 25.0,
+   "prix_kwh": 24.882292,
+   "certificats_verts": 0.0,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 28.968083,
+    "prix_nuit": 21.441256,
+    "redevance": 25.0,
+    "certificats_verts": 0.0,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 217,
+   "fournisseur": "LUMINUS",
+   "produit": "BasicFlex Online",
+   "type": "variable",
+   "duree": 2,
+   "en_ligne": true,
+   "debut": "2023-06-30",
+   "fin": null,
+   "formule": "Jour (compteur de jour) = 0,10973 x Belpex + 5,6044 Jour (compteur de jour et de nuit) = 0,12913 x Belpex + 5,75273 Nuit (compteur de jour et de nuit) = 0,09413 x Belpex + 5,49517 Exclusif Nuit = 0,09413 x Belpex + 5,49517",
+   "parametre": "162,402210",
+   "fiche": "https://www.luminus.be/api-next/get-pricelist?documentSlug=basicflex&energyType=electricity&language=fr&tabValue=Wallonia",
+   "conditions_generales": "https://www.luminus.be/-/media/general/documents/generalterms/res_generalconditions_fr.pdf",
+   "redevance": 25.0,
+   "prix_kwh": 24.830283,
+   "certificats_verts": 0.0,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM",
+    "statut": "exact",
+    "raison": "vérifié contre Engie, Luminus et Mega"
+   },
+   "decodage": {
+    "coefficient": 0.10973,
+    "unite_terme": "c€/kWh",
+    "constante": 5.6044,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.10973,
+    "constante_ckwh_htva": 5.6044,
+    "parametre_vreg": 162.40221
+   },
+   "bihoraire": {
+    "prix_jour": 28.327151,
+    "prix_nuit": 22.029015,
+    "redevance": 25.0,
+    "certificats_verts": 0.0,
+    "decodage_jour": {
+     "coefficient": 0.12913,
+     "unite_terme": "c€/kWh",
+     "constante": 5.75273,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.12913,
+     "constante_ckwh_htva": 5.75273,
+     "parametre_vreg": 162.40221
+    },
+    "decodage_nuit": {
+     "coefficient": 0.09413,
+     "unite_terme": "c€/kWh",
+     "constante": 5.49517,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.09413,
+     "constante_ckwh_htva": 5.49517,
+     "parametre_vreg": 162.40221
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 20,
+   "fournisseur": "LUMINUS",
+   "produit": "Comfy",
+   "type": "fixe",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2018-09-30",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://www.luminus.be/api-next/get-pricelist?documentSlug=comfy&energyType=electricity&language=fr&tabValue=Wallonia",
+   "conditions_generales": "https://www.luminus.be/-/media/general/documents/generalterms/res_generalconditions_fr.pdf",
+   "redevance": 65.0,
+   "prix_kwh": 28.276708,
+   "certificats_verts": 0.0,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 32.561854,
+    "prix_nuit": 24.689085,
+    "redevance": 65.0,
+    "certificats_verts": 0.0,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 21,
+   "fournisseur": "LUMINUS",
+   "produit": "Comfy+",
+   "type": "fixe",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2020-09-30",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://www.luminus.be/api-next/get-pricelist?documentSlug=comfy-plus&energyType=electricity&language=fr&tabValue=Wallonia",
+   "conditions_generales": "https://www.luminus.be/-/media/general/documents/generalterms/res_generalconditions_fr.pdf",
+   "redevance": 65.0,
+   "prix_kwh": 30.089308,
+   "certificats_verts": 0.0,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 34.662413,
+    "prix_nuit": 26.289622,
+    "redevance": 65.0,
+    "certificats_verts": 0.0,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 22,
+   "fournisseur": "LUMINUS",
+   "produit": "ComfyFlex",
+   "type": "variable",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2020-10-14",
+   "fin": null,
+   "formule": "Jour (compteur de jour) = 0,10988 x Belpex + 7,98279 Jour (compteur de jour et de nuit) = 0,12928 x Belpex + 8,57539 Nuit (compteur de jour et de nuit) = 0,09428 x Belpex + 7,54638 Exclusif Nuit = 0,09428 x Belpex + 7,54638",
+   "parametre": "161,442810",
+   "fiche": "https://www.luminus.be/api-next/get-pricelist?documentSlug=comfyflex&energyType=electricity&language=fr&tabValue=Wallonia",
+   "conditions_generales": "https://www.luminus.be/-/media/general/documents/generalterms/res_generalconditions_fr.pdf",
+   "redevance": 65.0,
+   "prix_kwh": 27.265454,
+   "certificats_verts": 0.030302,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM",
+    "statut": "approche",
+    "raison": "le paramètre du comparateur n’est pas la moyenne mensuelle (périodicité ou pondération différente)"
+   },
+   "decodage": {
+    "coefficient": 0.10988,
+    "unite_terme": "c€/kWh",
+    "constante": 7.98279,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.10988,
+    "constante_ckwh_htva": 7.98279,
+    "parametre_vreg": 161.44281
+   },
+   "bihoraire": {
+    "prix_jour": 31.213519,
+    "prix_nuit": 24.13324,
+    "redevance": 65.0,
+    "certificats_verts": 0.030302,
+    "decodage_jour": {
+     "coefficient": 0.12928,
+     "unite_terme": "c€/kWh",
+     "constante": 8.57539,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.12928,
+     "constante_ckwh_htva": 8.57539,
+     "parametre_vreg": 161.44281
+    },
+    "decodage_nuit": {
+     "coefficient": 0.09428,
+     "unite_terme": "c€/kWh",
+     "constante": 7.54638,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.09428,
+     "constante_ckwh_htva": 7.54638,
+     "parametre_vreg": 161.44281
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 23,
+   "fournisseur": "LUMINUS",
+   "produit": "ComfyFlex+",
+   "type": "variable",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2020-10-14",
+   "fin": null,
+   "formule": "Jour (compteur de jour) = 0,10988 x Belpex + 9,60279 Jour (compteur de jour et de nuit) = 0,12928 x Belpex + 10,45275 Nuit (compteur de jour et de nuit) = 0,09428 x Belpex + 8,97685 Exclusif Nuit = 0,09428 x Belpex + 8,97685",
+   "parametre": "161,442810",
+   "fiche": "https://www.luminus.be/api-next/get-pricelist?documentSlug=comfyflex-plus&energyType=electricity&language=fr&tabValue=Wallonia",
+   "conditions_generales": "https://www.luminus.be/-/media/general/documents/generalterms/res_generalconditions_fr.pdf",
+   "redevance": 65.0,
+   "prix_kwh": 28.982654,
+   "certificats_verts": 0.0,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM",
+    "statut": "approche",
+    "raison": "le paramètre du comparateur n’est pas la moyenne mensuelle (périodicité ou pondération différente)"
+   },
+   "decodage": {
+    "coefficient": 0.10988,
+    "unite_terme": "c€/kWh",
+    "constante": 9.60279,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.10988,
+    "constante_ckwh_htva": 9.60279,
+    "parametre_vreg": 161.44281
+   },
+   "bihoraire": {
+    "prix_jour": 33.203521,
+    "prix_nuit": 25.649539,
+    "redevance": 65.0,
+    "certificats_verts": 0.0,
+    "decodage_jour": {
+     "coefficient": 0.12928,
+     "unite_terme": "c€/kWh",
+     "constante": 10.45275,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.12928,
+     "constante_ckwh_htva": 10.45275,
+     "parametre_vreg": 161.44281
+    },
+    "decodage_nuit": {
+     "coefficient": 0.09428,
+     "unite_terme": "c€/kWh",
+     "constante": 8.97685,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.09428,
+     "constante_ckwh_htva": 8.97685,
+     "parametre_vreg": 161.44281
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 347,
+   "fournisseur": "LUMINUS",
+   "produit": "Dynamic Online",
+   "type": "dynamique",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2025-04-30",
+   "fin": null,
+   "formule": "Jour (compteur de jour) = 0,10185 x Belpex H + 5,38784 Jour (compteur de jour et de nuit) = 0,10185 x Belpex H + 5,38784 Nuit (compteur de jour et de nuit) = 0,10185 x Belpex H + 5,38784",
+   "parametre": null,
+   "fiche": "https://www.luminus.be/api-next/get-pricelist?documentSlug=dynamic&energyType=electricity&language=fr&tabValue=Wallonia",
+   "conditions_generales": "https://www.luminus.be/-/media/general/documents/generalterms/res_generalconditions_fr.pdf",
+   "redevance": 75.0,
+   "prix_kwh": 23.973955,
+   "certificats_verts": 0.0,
+   "tranches": false,
+   "compteur_intelligent": true,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 245,
+   "fournisseur": "LUMINUS",
+   "produit": "MaxxFix",
+   "type": "fixe",
+   "duree": 2,
+   "en_ligne": true,
+   "debut": "2024-04-30",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://www.luminus.be/api-next/get-pricelist?documentSlug=maxxfix&energyType=electricity&language=fr&tabValue=Wallonia",
+   "conditions_generales": "https://www.luminus.be/-/media/general/documents/generalterms/res_generalconditions_fr.pdf",
+   "redevance": 65.0,
+   "prix_kwh": 26.502056,
+   "certificats_verts": 0.0,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 30.529696,
+    "prix_nuit": 23.104046,
+    "redevance": 65.0,
+    "certificats_verts": 0.0,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 249,
+   "fournisseur": "LUMINUS",
+   "produit": "MaxxFlex",
+   "type": "variable",
+   "duree": 2,
+   "en_ligne": true,
+   "debut": "2024-04-30",
+   "fin": null,
+   "formule": "Jour (compteur de jour) = 0,10973 x Belpex + 6,61153 Jour (compteur de jour et de nuit) = 0,12913 x Belpex + 7,01372 Nuit (compteur de jour et de nuit) = 0,09413 x Belpex + 6,31534 Exclusif Nuit = 0,09413 x Belpex + 6,31534",
+   "parametre": "162,402210",
+   "fiche": "https://www.luminus.be/api-next/get-pricelist?documentSlug=maxxflex&energyType=electricity&language=fr&tabValue=Wallonia",
+   "conditions_generales": "https://www.luminus.be/-/media/general/documents/generalterms/res_generalconditions_fr.pdf",
+   "redevance": 65.0,
+   "prix_kwh": 25.89784,
+   "certificats_verts": 0.0,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM",
+    "statut": "exact",
+    "raison": "vérifié contre Engie, Luminus et Mega"
+   },
+   "decodage": {
+    "coefficient": 0.10973,
+    "unite_terme": "c€/kWh",
+    "constante": 6.61153,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.10973,
+    "constante_ckwh_htva": 6.61153,
+    "parametre_vreg": 162.40221
+   },
+   "bihoraire": {
+    "prix_jour": 29.6638,
+    "prix_nuit": 22.898396,
+    "redevance": 65.0,
+    "certificats_verts": 0.0,
+    "decodage_jour": {
+     "coefficient": 0.12913,
+     "unite_terme": "c€/kWh",
+     "constante": 7.01372,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.12913,
+     "constante_ckwh_htva": 7.01372,
+     "parametre_vreg": 162.40221
+    },
+    "decodage_nuit": {
+     "coefficient": 0.09413,
+     "unite_terme": "c€/kWh",
+     "constante": 6.31534,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.09413,
+     "constante_ckwh_htva": 6.31534,
+     "parametre_vreg": 162.40221
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 545,
+   "fournisseur": "LUMINUS",
+   "produit": "SmartFlex",
+   "type": "variable",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2026-11-30",
+   "fin": null,
+   "formule": "SmartFlex Heures pleines = 0,13033 x Belpex + 5,89262 SmartFlex Heures creuses = 0,10833 x Belpex + 5,81262 SmartFlex Heures super-creuses = 0,04133 x Belpex + 5,81262 Happy Sunday = 0 x Belpex + 0",
+   "parametre": "162.40221",
+   "fiche": "https://www.luminus.be/api-next/get-pricelist?documentSlug=smartflex&energyType=electricity&language=fr&tabValue=Wallonia",
+   "conditions_generales": "https://www.luminus.be/-/media/general/documents/generalterms/pro_generalconditions_fr.pdf",
+   "redevance": 65.0,
+   "prix_kwh": 25.336049,
+   "certificats_verts": 0.0,
+   "tranches": false,
+   "compteur_intelligent": true,
+   "rattachement": {
+    "indice": "Epex DAM",
+    "statut": "exact",
+    "raison": "vérifié contre Engie, Luminus et Mega"
+   },
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 536,
+   "fournisseur": "MEGA",
+   "produit": "Achat groupé Wikipower Octobre 2026 - FIX",
+   "type": "fixe",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2026-11-08",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-WP1026-Fix.pdf",
+   "conditions_generales": "https://www.mega.be/fr/energie/conditions",
+   "redevance": 0.0,
+   "prix_kwh": 18.1737,
+   "certificats_verts": 3.26586,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 21.51376,
+    "prix_nuit": 15.89576,
+    "redevance": 0.0,
+    "certificats_verts": 3.26586,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 540,
+   "fournisseur": "MEGA",
+   "produit": "Achat groupé Wikipower Octobre 2026 - FLEX",
+   "type": "variable",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2026-11-08",
+   "fin": null,
+   "formule": "(HTVA); Epex RLP * 1,001302 c€/kWh",
+   "parametre": "168.64943",
+   "fiche": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-WP1026_D-Var.pdf",
+   "conditions_generales": "https://www.mega.be/fr/energie/conditions",
+   "redevance": 0.0,
+   "prix_kwh": 17.900115,
+   "certificats_verts": 3.26586,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 1.001302,
+    "unite_terme": "€/MWh",
+    "constante": 0.0,
+    "unite_constante": "€/MWh",
+    "pente_ckwh": 0.10013,
+    "constante_ckwh_htva": 0.0,
+    "parametre_vreg": 168.64943
+   },
+   "bihoraire": {
+    "prix_jour": 17.900115,
+    "prix_nuit": 17.900115,
+    "redevance": 0.0,
+    "certificats_verts": 3.26586,
+    "decodage_jour": {
+     "coefficient": 1.001302,
+     "unite_terme": "€/MWh",
+     "constante": 0.0,
+     "unite_constante": "€/MWh",
+     "pente_ckwh": 0.10013,
+     "constante_ckwh_htva": 0.0,
+     "parametre_vreg": 168.64943
+    },
+    "decodage_nuit": {
+     "coefficient": 1.001302,
+     "unite_terme": "€/MWh",
+     "constante": 0.0,
+     "unite_constante": "€/MWh",
+     "pente_ckwh": 0.10013,
+     "constante_ckwh_htva": 0.0,
+     "parametre_vreg": 168.64943
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 146,
+   "fournisseur": "MEGA",
+   "produit": "Cosy Green Fixed",
+   "type": "fixe",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2023-05-31",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Cosy0112-Fixed.pdf",
+   "conditions_generales": "https://www.mega.be/fr/conditions-generales-de-vente",
+   "redevance": 145.0,
+   "prix_kwh": 23.44084,
+   "certificats_verts": 3.26586,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 26.76606,
+    "prix_nuit": 21.24558,
+    "redevance": 145.0,
+    "certificats_verts": 3.26586,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 145,
+   "fournisseur": "MEGA",
+   "produit": "Cosy Green Flex",
+   "type": "variable",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2023-05-31",
+   "fin": null,
+   "formule": "(HTVA); Compteur mono-horaire : Epex RLP * 1,1095 + 3,35 c€/kWh; Compteur bi-horaire - Jour : Epex RLP * 1,3275 + 3,35 c€/kWh; Compteur bi-horaire - Nuit : Epex RLP * 0,94 + 3,35 c€/kWh; Compteur exclusif nuit : Epex RLP * 0,94 + 3,35 c€/kWh",
+   "parametre": "168.64943",
+   "fiche": "https:///my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Cosy0112.pdf",
+   "conditions_generales": "https://www.mega.be//nl/algemene-voorwaarden",
+   "redevance": 105.0,
+   "prix_kwh": 23.385354,
+   "certificats_verts": 3.26586,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 1.1095,
+    "unite_terme": "€/MWh",
+    "constante": 3.35,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.11095,
+    "constante_ckwh_htva": 3.35,
+    "parametre_vreg": 168.64943
+   },
+   "bihoraire": {
+    "prix_jour": 27.282505,
+    "prix_nuit": 20.355229,
+    "redevance": 105.0,
+    "certificats_verts": 3.26586,
+    "decodage_jour": {
+     "coefficient": 1.3275,
+     "unite_terme": "€/MWh",
+     "constante": 3.35,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.13275,
+     "constante_ckwh_htva": 3.35,
+     "parametre_vreg": 168.64943
+    },
+    "decodage_nuit": {
+     "coefficient": 0.94,
+     "unite_terme": "€/MWh",
+     "constante": 3.35,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.094,
+     "constante_ckwh_htva": 3.35,
+     "parametre_vreg": 168.64943
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 491,
+   "fournisseur": "MEGA",
+   "produit": "Dynamic",
+   "type": "dynamique",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2026-05-04",
+   "fin": null,
+   "formule": "(HTVA); Belpex * 1,05 + 0,45 c€/lWh",
+   "parametre": null,
+   "fiche": "https://my.mega.be/resources/tarif/Mega-NL-EL-B2C-WL-122026-Dynamic0112.pdf",
+   "conditions_generales": "https://www.mega.be//nl/algemene-voorwaarden",
+   "redevance": 85.0,
+   "prix_kwh": 19.306673,
+   "certificats_verts": 3.26586,
+   "tranches": false,
+   "compteur_intelligent": true,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 330,
+   "fournisseur": "MEGA",
+   "produit": "Offre spéciale Testachats - FIX",
+   "type": "fixe",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2025-03-31",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-TA0526_0112-Fix.pdf",
+   "conditions_generales": "https://www.mega.be/nl/energie/voorwaarden",
+   "redevance": 60.0,
+   "prix_kwh": 27.97764,
+   "certificats_verts": 3.26586,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 32.12436,
+    "prix_nuit": 25.24178,
+    "redevance": 60.0,
+    "certificats_verts": 3.26586,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 334,
+   "fournisseur": "MEGA",
+   "produit": "Offre spéciale Testachats - VAR",
+   "type": "variable",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2025-03-31",
+   "fin": null,
+   "formule": "(HTVA) : Epex * 1,09 + 3,45 c€/kWh",
+   "parametre": "162.40221",
+   "fiche": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-TA0526_0112-Var.pdf",
+   "conditions_generales": "https://www.mega.be/nl/energie/voorwaarden",
+   "redevance": 60.0,
+   "prix_kwh": 22.420951,
+   "certificats_verts": 3.26586,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM",
+    "statut": "exact",
+    "raison": "vérifié contre Engie, Luminus et Mega"
+   },
+   "decodage": {
+    "coefficient": 1.09,
+    "unite_terme": "€/MWh",
+    "constante": 3.45,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.109,
+    "constante_ckwh_htva": 3.45,
+    "parametre_vreg": 162.40221
+   },
+   "bihoraire": {
+    "prix_jour": 22.420951,
+    "prix_nuit": 22.420951,
+    "redevance": 60.0,
+    "certificats_verts": 3.26586,
+    "decodage_jour": {
+     "coefficient": 1.09,
+     "unite_terme": "€/MWh",
+     "constante": 3.45,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.109,
+     "constante_ckwh_htva": 3.45,
+     "parametre_vreg": 162.40221
+    },
+    "decodage_nuit": {
+     "coefficient": 1.09,
+     "unite_terme": "€/MWh",
+     "constante": 3.45,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.109,
+     "constante_ckwh_htva": 3.45,
+     "parametre_vreg": 162.40221
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 308,
+   "fournisseur": "MEGA",
+   "produit": "Online Green Fixed",
+   "type": "fixe",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2024-12-31",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Online0112-Fixed.pdf",
+   "conditions_generales": "https://www.mega.be//nl/algemene-voorwaarden",
+   "redevance": 60.0,
+   "prix_kwh": 26.91764,
+   "certificats_verts": 3.26586,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 31.06436,
+    "prix_nuit": 24.18178,
+    "redevance": 60.0,
+    "certificats_verts": 3.26586,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 148,
+   "fournisseur": "MEGA",
+   "produit": "Online Green Flex",
+   "type": "variable",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2023-05-31",
+   "fin": null,
+   "formule": "(HTVA); Compteur mono-horaire : Epex RLP * 1,1095 + 2,55 c€/kWh; Compteur bi-horaire heures pleines : Epex RLP * 1,3275 + 2,55 c€/kWh; Compteur bi-horaire heures creuses : Epex RLP* 0,94 + 2,55 c€/kWh; Compteur exclusif nuit : Epex RLP * 0,94 + 2,55 c€/kWh",
+   "parametre": "168.64943",
+   "fiche": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Online0112-Green.pdf",
+   "conditions_generales": "https://www.mega.be//nl/algemene-voorwaarden",
+   "redevance": 45.0,
+   "prix_kwh": 22.537354,
+   "certificats_verts": 3.26586,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 1.1095,
+    "unite_terme": "€/MWh",
+    "constante": 2.55,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.11095,
+    "constante_ckwh_htva": 2.55,
+    "parametre_vreg": 168.64943
+   },
+   "bihoraire": {
+    "prix_jour": 26.434505,
+    "prix_nuit": 19.507229,
+    "redevance": 45.0,
+    "certificats_verts": 3.26586,
+    "decodage_jour": {
+     "coefficient": 1.3275,
+     "unite_terme": "€/MWh",
+     "constante": 2.55,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.13275,
+     "constante_ckwh_htva": 2.55,
+     "parametre_vreg": 168.64943
+    },
+    "decodage_nuit": {
+     "coefficient": 0.94,
+     "unite_terme": "€/MWh",
+     "constante": 2.55,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.094,
+     "constante_ckwh_htva": 2.55,
+     "parametre_vreg": 168.64943
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 200,
+   "fournisseur": "MEGA",
+   "produit": "Smart Green Fixed",
+   "type": "fixe",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2023-07-31",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Smart0112-Fixed.pdf",
+   "conditions_generales": "https://www.mega.be//nl/algemene-voorwaarden",
+   "redevance": 110.0,
+   "prix_kwh": 27.76564,
+   "certificats_verts": 3.26586,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 31.91236,
+    "prix_nuit": 25.02978,
+    "redevance": 110.0,
+    "certificats_verts": 3.26586,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 149,
+   "fournisseur": "MEGA",
+   "produit": "Smart Green Flex",
+   "type": "variable",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2023-05-31",
+   "fin": null,
+   "formule": "(HTVA); Compteur mono-horaire : Epex RLP * 1,1095 + 3,35 c€/kWh; Compteur bi-horaire - Jour : Epex RLP * 1,3275 + 3,35 c€/kWh; Compteur bi-horaire - Nuit : Epex RLP * 0,94 + 3,35 c€/kWh; Compteur exclusif nuit : Epex RLP * 0,94 + 3,35 c€/kWh",
+   "parametre": "168.64943",
+   "fiche": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Smart0112.pdf",
+   "conditions_generales": "https://www.mega.be//nl/algemene-voorwaarden",
+   "redevance": 70.0,
+   "prix_kwh": 23.385354,
+   "certificats_verts": 3.26586,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 1.1095,
+    "unite_terme": "€/MWh",
+    "constante": 3.35,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.11095,
+    "constante_ckwh_htva": 3.35,
+    "parametre_vreg": 168.64943
+   },
+   "bihoraire": {
+    "prix_jour": 27.282505,
+    "prix_nuit": 20.355229,
+    "redevance": 70.0,
+    "certificats_verts": 3.26586,
+    "decodage_jour": {
+     "coefficient": 1.3275,
+     "unite_terme": "€/MWh",
+     "constante": 3.35,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.13275,
+     "constante_ckwh_htva": 3.35,
+     "parametre_vreg": 168.64943
+    },
+    "decodage_nuit": {
+     "coefficient": 0.94,
+     "unite_terme": "€/MWh",
+     "constante": 3.35,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.094,
+     "constante_ckwh_htva": 3.35,
+     "parametre_vreg": 168.64943
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 443,
+   "fournisseur": "MEGA",
+   "produit": "Zen Green Fixed",
+   "type": "fixe",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2026-01-31",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://my.mega.be/resources/tarif/Mega-FR-EL-B2C-WL-122026-Zen0112-Fix.pdf",
+   "conditions_generales": "https://www.mega.be//nl/algemene-voorwaarden",
+   "redevance": 110.0,
+   "prix_kwh": 23.01684,
+   "certificats_verts": 3.26586,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 26.34206,
+    "prix_nuit": 20.82158,
+    "redevance": 110.0,
+    "certificats_verts": 3.26586,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 516,
+   "fournisseur": "OCTA+",
+   "produit": "Basic Online",
+   "type": "variable",
+   "duree": -1,
+   "en_ligne": true,
+   "debut": "2026-09-30",
+   "fin": null,
+   "formule": "CCompteur mono (TH) : Epex RLP x 1,04 + 3,23 ; Compteur bi (HI) : Epex RLP x 1,259 + 3,23 ; Compteur bi (LO) : Epex RLP x 0,877 + 3,23 ; Compteur exclusif nuit (EX) : Epex RLP x 0,961 + 3,23 ; Impact Eco : Epex RLP x 0,804 + 3,23 ; Impact Medium : Epex RLP x 1,116 + 3,23 ; Impact Pic : Epex RLP x 1,340 + 3,23.",
+   "parametre": "Epex RLP 168.65€",
+   "fiche": "https://files.octaplus.be/tariffs/E_OCTA_BASICONLINE_RE_WL_FR.pdf?_ga=2.76886480.453097928.1717492506-1438632901.1670394591",
+   "conditions_generales": "https://octa.cdn.prismic.io/octa/15f458b5-49ad-4392-a125-4a8d27858f31_cgv+conso+fr.pdf",
+   "redevance": 9.9958,
+   "prix_kwh": 18.934293,
+   "certificats_verts": 3.2648,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 1.04,
+    "unite_terme": "€/MWh",
+    "constante": 3.23,
+    "unite_constante": "€/MWh",
+    "pente_ckwh": 0.104,
+    "constante_ckwh_htva": 0.323,
+    "parametre_vreg": 168.65
+   },
+   "bihoraire": {
+    "prix_jour": 22.849321,
+    "prix_nuit": 16.020368,
+    "redevance": 9.9958,
+    "certificats_verts": 3.2648,
+    "decodage_jour": {
+     "coefficient": 1.259,
+     "unite_terme": "€/MWh",
+     "constante": 3.23,
+     "unite_constante": "€/MWh",
+     "pente_ckwh": 0.1259,
+     "constante_ckwh_htva": 0.323,
+     "parametre_vreg": 168.65
+    },
+    "decodage_nuit": {
+     "coefficient": 0.877,
+     "unite_terme": "€/MWh",
+     "constante": 3.23,
+     "unite_constante": "€/MWh",
+     "pente_ckwh": 0.0877,
+     "constante_ckwh_htva": 0.323,
+     "parametre_vreg": 168.65
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 517,
+   "fournisseur": "OCTA+",
+   "produit": "Boost Fix",
+   "type": "fixe",
+   "duree": -1,
+   "en_ligne": true,
+   "debut": "2026-09-30",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://files.octaplus.be/tariffs/E_OCTA_BOOSTFIX_RE_WL_FR.pdf",
+   "conditions_generales": "https://octa.cdn.prismic.io/octa/aQhx8rpReVYa38EH_CGV_RES_FR_202511.pdf",
+   "redevance": 109.9962,
+   "prix_kwh": 21.486189,
+   "certificats_verts": 3.2648,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 25.153513,
+    "prix_nuit": 18.763722,
+    "redevance": 109.9962,
+    "certificats_verts": 3.2648,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 515,
+   "fournisseur": "OCTA+",
+   "produit": "Boost Flex",
+   "type": "variable",
+   "duree": -1,
+   "en_ligne": true,
+   "debut": "2026-09-30",
+   "fin": null,
+   "formule": "Compteur mono (TH) : Epex RLP x 1,066 + 6,77 ; Compteur bi (HI) : Epex RLP x 1,285 + 6,77 ; Compteur bi (LO) : Epex RLP x 0,903 + 6,77 ; Compteur exclusif nuit (EX) : Epex RLP x 0,987 + 6,77 ; Impact Eco : Epex RLP x 0,830 + 6,77 ; Impact Medium : Epex RLP x 1,142 + 6,77 ; Impact Pic : Epex RLP x 1,366 + 6,77.",
+   "parametre": "Epex RLP 168.65 €",
+   "fiche": "https://files.octaplus.be/tariffs/E_OCTA_BOOSTFLEX_RE_WL_FR.pdf?_ga=2.76886480.453097928.1717492506-1438632901.1670394591",
+   "conditions_generales": "https://octa.cdn.prismic.io/octa/15f458b5-49ad-4392-a125-4a8d27858f31_cgv+conso+fr.pdf",
+   "redevance": 64.9992,
+   "prix_kwh": 19.774331,
+   "certificats_verts": 3.2648,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 1.066,
+    "unite_terme": "€/MWh",
+    "constante": 6.77,
+    "unite_constante": "€/MWh",
+    "pente_ckwh": 0.1066,
+    "constante_ckwh_htva": 0.677,
+    "parametre_vreg": 168.65
+   },
+   "bihoraire": {
+    "prix_jour": 23.689359,
+    "prix_nuit": 16.860406,
+    "redevance": 64.9992,
+    "certificats_verts": 3.2648,
+    "decodage_jour": {
+     "coefficient": 1.285,
+     "unite_terme": "€/MWh",
+     "constante": 6.77,
+     "unite_constante": "€/MWh",
+     "pente_ckwh": 0.1285,
+     "constante_ckwh_htva": 0.677,
+     "parametre_vreg": 168.65
+    },
+    "decodage_nuit": {
+     "coefficient": 0.903,
+     "unite_terme": "€/MWh",
+     "constante": 6.77,
+     "unite_constante": "€/MWh",
+     "pente_ckwh": 0.0903,
+     "constante_ckwh_htva": 0.677,
+     "parametre_vreg": 168.65
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 321,
+   "fournisseur": "OCTA+",
+   "produit": "Dynamic",
+   "type": "dynamique",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2025-02-28",
+   "fin": null,
+   "formule": "Epex 15' * 1,094 + 5,52",
+   "parametre": "Belpex H",
+   "fiche": "https://files.octaplus.be/tariffs/E_OCTA_DYNAMIC_RE_WL_FR.pdf",
+   "conditions_generales": "https://octa.cdn.prismic.io/octa/15f458b5-49ad-4392-a125-4a8d27858f31_cgv+conso+fr.pdf",
+   "redevance": 64.9992,
+   "prix_kwh": 20.203814,
+   "certificats_verts": 3.2648,
+   "tranches": false,
+   "compteur_intelligent": true,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 526,
+   "fournisseur": "OCTA+",
+   "produit": "Eco Boost Fix",
+   "type": "fixe",
+   "duree": -1,
+   "en_ligne": true,
+   "debut": "2026-09-30",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://files.octaplus.be/tariffs/E_OCTA_ECOBOOSTFIX_RE_WL_FR.pdf",
+   "conditions_generales": "https://octa.cdn.prismic.io/octa/aQhx8rpReVYa38EH_CGV_RES_FR_202511.pdf",
+   "redevance": 150.0006,
+   "prix_kwh": 23.975069,
+   "certificats_verts": 3.2648,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 27.642393,
+    "prix_nuit": 21.252602,
+    "redevance": 150.0006,
+    "certificats_verts": 3.2648,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 522,
+   "fournisseur": "OCTA+",
+   "produit": "Eco Boost Flex",
+   "type": "variable",
+   "duree": -1,
+   "en_ligne": true,
+   "debut": "2026-09-30",
+   "fin": null,
+   "formule": "Compteur mono (TH) : Epex RLP x 1,056 + 33,27 ; Compteur bi (HI) : Epex RLP x 1,275 + 33,27 ; Compteur bi (LO) : Epex RLP x 0,893 + 33,27 ; Compteur exclusif nuit (EX) : Epex RLP x 0,977 + 33,27 ; Impact Eco : Epex RLP x 0,820 + 33,27 ; Impact Medium : Epex RLP x 1,132 + 33,27 ; Impact Pic : Epex RLP x 1,356 + 33,27.",
+   "parametre": "EPEX RLP 168.65 €",
+   "fiche": "https://files.octaplus.be/tariffs/E_OCTA_ECOBOOSTFLEX_RE_WL_FR.pdf?_ga=2.76886480.453097928.1717492506-1438632901.1670394591",
+   "conditions_generales": "https://octa.cdn.prismic.io/octa/15f458b5-49ad-4392-a125-4a8d27858f31_cgv+conso+fr.pdf",
+   "redevance": 150.0006,
+   "prix_kwh": 22.404563,
+   "certificats_verts": 3.2648,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 1.056,
+    "unite_terme": "€/MWh",
+    "constante": 33.27,
+    "unite_constante": "€/MWh",
+    "pente_ckwh": 0.1056,
+    "constante_ckwh_htva": 3.327,
+    "parametre_vreg": 168.65
+   },
+   "bihoraire": {
+    "prix_jour": 26.31959,
+    "prix_nuit": 21.100281,
+    "redevance": 150.0006,
+    "certificats_verts": 3.2648,
+    "decodage_jour": {
+     "coefficient": 1.275,
+     "unite_terme": "€/MWh",
+     "constante": 33.27,
+     "unite_constante": "€/MWh",
+     "pente_ckwh": 0.1275,
+     "constante_ckwh_htva": 3.327,
+     "parametre_vreg": 168.65
+    },
+    "decodage_nuit": null,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 323,
+   "fournisseur": "OCTA+",
+   "produit": "Eco Dynamic",
+   "type": "dynamique",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2025-02-28",
+   "fin": null,
+   "formule": "Epex 15' * 1,087 + 13.17",
+   "parametre": "Belpex H",
+   "fiche": "https://files.octaplus.be/tariffs/E_OCTA_ECODYNAMIC_RE_WL_FR.pdf",
+   "conditions_generales": "https://octa.cdn.prismic.io/octa/15f458b5-49ad-4392-a125-4a8d27858f31_cgv+conso+fr.pdf",
+   "redevance": 150.0006,
+   "prix_kwh": 20.94554,
+   "certificats_verts": 3.2648,
+   "tranches": false,
+   "compteur_intelligent": true,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 17,
+   "fournisseur": "OCTA+",
+   "produit": "Smart Variable",
+   "type": "variable",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2023-04-30",
+   "fin": null,
+   "formule": "compteur monohoraire : Belpex RLP * 1,15 + 10 ; compteur bihoraire heures pleines : Belpex RLP * 1,29 + 10 ; compteur bihoraire heures creuses : Belpex RLP * 1,011 + 10 ; compteur exclusif nuit : Belpex RLP * 1,061 + 10",
+   "parametre": "Belpex RLP 168.65 €",
+   "fiche": "https://files.octaplus.be/tariffs/E_OCTA_SMARTVARIABLE_RE_WL_FR.pdf?_ga=2.144194416.453097928.1717492506-1438632901.1670394591",
+   "conditions_generales": "https://octa.cdn.prismic.io/octa/15f458b5-49ad-4392-a125-4a8d27858f31_cgv+conso+fr.pdf",
+   "redevance": 64.9992,
+   "prix_kwh": 21.618366,
+   "certificats_verts": 3.2648,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 1.15,
+    "unite_terme": "€/MWh",
+    "constante": 10.0,
+    "unite_constante": "€/MWh",
+    "pente_ckwh": 0.115,
+    "constante_ckwh_htva": 1.0,
+    "parametre_vreg": 168.65
+   },
+   "bihoraire": {
+    "prix_jour": 24.121123,
+    "prix_nuit": 19.133485,
+    "redevance": 64.9992,
+    "certificats_verts": 3.2648,
+    "decodage_jour": {
+     "coefficient": 1.29,
+     "unite_terme": "€/MWh",
+     "constante": 10.0,
+     "unite_constante": "€/MWh",
+     "pente_ckwh": 0.129,
+     "constante_ckwh_htva": 1.0,
+     "parametre_vreg": 168.65
+    },
+    "decodage_nuit": {
+     "coefficient": 1.011,
+     "unite_terme": "€/MWh",
+     "constante": 10.0,
+     "unite_constante": "€/MWh",
+     "pente_ckwh": 0.1011,
+     "constante_ckwh_htva": 1.0,
+     "parametre_vreg": 168.65
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 131,
+   "fournisseur": "Tarif social",
+   "produit": "Tarif Social Electricité",
+   "type": "fixe",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2022-12-31",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": null,
+   "conditions_generales": null,
+   "redevance": 0.0,
+   "prix_kwh": 26.95686,
+   "certificats_verts": 0.0,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 26.95686,
+    "prix_nuit": 25.76648,
+    "redevance": 0.0,
+    "certificats_verts": 0.0,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 399,
+   "fournisseur": "TotalEnergies",
+   "produit": "myComfort Fixed",
+   "type": "fixe",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2025-09-30",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/MYCOMFORT-FIXED_ELECTRICITY_WAL_FR.pdf",
+   "conditions_generales": "https://totalenergies.be/fr/particuliers/conditions-generales-totalenergies-groupe",
+   "redevance": 90.0046,
+   "prix_kwh": 22.202124,
+   "certificats_verts": 3.340272,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 23.758734,
+    "prix_nuit": 20.851578,
+    "redevance": 90.0046,
+    "certificats_verts": 3.340272,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 397,
+   "fournisseur": "TotalEnergies",
+   "produit": "myComfort Variable",
+   "type": "variable",
+   "duree": null,
+   "en_ligne": true,
+   "debut": "2025-09-30",
+   "fin": null,
+   "formule": "0.1068 * BELPEXM_RLP + 2.7 0.1175 * BELPEXM_RLP + 2.7 0.0976 * BELPEXM_RLP + 2.7 0.0982 * BELPEXM_RLP + 2.65",
+   "parametre": "€ 168,64943",
+   "fiche": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/MYCOMFORT_ELECTRICITY_WAL_FR.pdf",
+   "conditions_generales": "https://totalenergies.be/fr/particuliers/conditions-generales-totalenergies-groupe",
+   "redevance": 90.0046,
+   "prix_kwh": 21.954402,
+   "certificats_verts": 3.340272,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 0.1068,
+    "unite_terme": "c€/kWh",
+    "constante": 2.7,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.1068,
+    "constante_ckwh_htva": 2.7,
+    "parametre_vreg": 168.64943
+   },
+   "bihoraire": {
+    "prix_jour": 23.867278,
+    "prix_nuit": 20.309706,
+    "redevance": 90.0046,
+    "certificats_verts": 3.340272,
+    "decodage_jour": {
+     "coefficient": 0.1175,
+     "unite_terme": "c€/kWh",
+     "constante": 2.7,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.1175,
+     "constante_ckwh_htva": 2.7,
+     "parametre_vreg": 168.64943
+    },
+    "decodage_nuit": {
+     "coefficient": 0.0976,
+     "unite_terme": "c€/kWh",
+     "constante": 2.7,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.0976,
+     "constante_ckwh_htva": 2.7,
+     "parametre_vreg": 168.64943
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 451,
+   "fournisseur": "TotalEnergies",
+   "produit": "myDynamic",
+   "type": "dynamique",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2026-01-31",
+   "fin": null,
+   "formule": "0.1024 * BELPEXH + 2.22 0.1024 * BELPEXH + 2.22 0.1024 * BELPEXH + 2.22 0.1024 * BELPEXH + 2.17",
+   "parametre": null,
+   "fiche": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/MYDYNAMIC_ELECTRICITY_WAL_FR.pdf",
+   "conditions_generales": "https://totalenergies.be/fr/particuliers/conditions-generales-totalenergies-groupe",
+   "redevance": 90.0046,
+   "prix_kwh": 20.715918,
+   "certificats_verts": 3.340272,
+   "tranches": false,
+   "compteur_intelligent": true,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": null
+  },
+  {
+   "id": 404,
+   "fournisseur": "TotalEnergies",
+   "produit": "myEssential Fixed",
+   "type": "fixe",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2025-09-30",
+   "fin": null,
+   "formule": null,
+   "parametre": null,
+   "fiche": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/MYESSENTIAL-FIXED_ELECTRICITY_WAL_FR.pdf",
+   "conditions_generales": "https://totalenergies.be/fr/particuliers/conditions-generales-totalenergies-groupe",
+   "redevance": 35.0012,
+   "prix_kwh": 21.427264,
+   "certificats_verts": 3.340272,
+   "tranches": false,
+   "rattachement": null,
+   "decodage": null,
+   "bihoraire": {
+    "prix_jour": 22.98398,
+    "prix_nuit": 20.076718,
+    "redevance": 35.0012,
+    "certificats_verts": 3.340272,
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  },
+  {
+   "id": 402,
+   "fournisseur": "TotalEnergies",
+   "produit": "myEssential Variable",
+   "type": "variable",
+   "duree": 1,
+   "en_ligne": true,
+   "debut": "2025-09-30",
+   "fin": null,
+   "formule": "0.1069 * BELPEXM_RLP + 1.96 0.1176 * BELPEXM_RLP + 1.96 0.0977 * BELPEXM_RLP + 1.96 0.1037 * BELPEXM_RLP + 1.91",
+   "parametre": "€ 168,64943",
+   "fiche": "https://totalenergies.be/static/marketing-documents/b2c/tariff-card/latest/MYESSENTIAL_ELECTRICITY_WAL_FR.pdf",
+   "conditions_generales": "https://totalenergies.be/fr/particuliers/conditions-generales-totalenergies-groupe",
+   "redevance": 35.0012,
+   "prix_kwh": 21.187916,
+   "certificats_verts": 3.340272,
+   "tranches": false,
+   "rattachement": {
+    "indice": "Epex DAM RLP",
+    "statut": "exact",
+    "raison": "vérifié contre le Belpex RLP M publié par Luminus"
+   },
+   "decodage": {
+    "coefficient": 0.1069,
+    "unite_terme": "c€/kWh",
+    "constante": 1.96,
+    "unite_constante": "c€/kWh",
+    "pente_ckwh": 0.1069,
+    "constante_ckwh_htva": 1.96,
+    "parametre_vreg": 168.64943
+   },
+   "bihoraire": {
+    "prix_jour": 23.100686,
+    "prix_nuit": 19.54322,
+    "redevance": 35.0012,
+    "certificats_verts": 3.340272,
+    "decodage_jour": {
+     "coefficient": 0.1176,
+     "unite_terme": "c€/kWh",
+     "constante": 1.96,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.1176,
+     "constante_ckwh_htva": 1.96,
+     "parametre_vreg": 168.64943
+    },
+    "decodage_nuit": {
+     "coefficient": 0.0977,
+     "unite_terme": "c€/kWh",
+     "constante": 1.96,
+     "unite_constante": "c€/kWh",
+     "pente_ckwh": 0.0977,
+     "constante_ckwh_htva": 1.96,
+     "parametre_vreg": 168.64943
+    },
+    "repartition": {
+     "jour": 3600,
+     "nuit": 3900
+    }
+   }
+  }
+ ]
+}
