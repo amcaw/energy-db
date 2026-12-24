@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-23T12:45:22+00:00",
+ "genere_le": "2026-12-24T12:54:56+00:00",
  "unite": "EUR/MWh",
  "indices": {
   "Endex 101": {
@@ -744,8 +744,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 75.6634,
-    "jours_connus": 23,
+    "valeur": 75.2771,
+    "jours_connus": 24,
     "jours_total": 31,
     "definitif": false
    }
@@ -800,8 +800,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 75.6634,
-    "jours_connus": 23,
+    "valeur": 75.2771,
+    "jours_connus": 24,
     "jours_total": 31,
     "definitif": false,
     "approche": "EEX EGSI TTF Day + Weekend, par jour de livraison"
@@ -855,8 +855,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 84.2398,
-    "jours_connus": 82,
+    "valeur": 84.0247,
+    "jours_connus": 83,
     "jours_total": 92,
     "definitif": false,
     "periode": "trimestre",
@@ -890,8 +890,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 75.4173,
-    "jours_connus": 23,
+    "valeur": 75.0487,
+    "jours_connus": 24,
     "jours_total": 31,
     "definitif": false
    }
@@ -946,8 +946,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 75.4173,
-    "jours_connus": 23,
+    "valeur": 75.0487,
+    "jours_connus": 24,
     "jours_total": 31,
     "definitif": false,
     "approche": "EEX EGSI TTF Day + Weekend, par jour de livraison"
@@ -1153,8 +1153,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 75.4597,
-    "jours_connus": 23,
+    "valeur": 75.0294,
+    "jours_connus": 24,
     "jours_total": 31,
     "definitif": false
    }
@@ -1186,8 +1186,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 75.4597,
-    "jours_connus": 23,
+    "valeur": 75.0294,
+    "jours_connus": 24,
     "jours_total": 31,
     "definitif": false
    }
@@ -1219,8 +1219,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 75.1955,
-    "jours_connus": 23,
+    "valeur": 74.7845,
+    "jours_connus": 24,
     "jours_total": 31,
     "definitif": false
    }
