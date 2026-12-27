@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-26T12:01:08+00:00",
+ "genere_le": "2026-12-27T12:08:14+00:00",
  "unite": "EUR/MWh",
  "indices": {
   "Endex 101": {
@@ -340,8 +340,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 213.8097,
-    "jours_connus": 24,
+    "valeur": 199.7839,
+    "jours_connus": 27,
     "jours_total": 31,
     "definitif": false
    }
@@ -375,8 +375,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 218.1747,
-    "jours_connus": 24,
+    "valeur": 203.8758,
+    "jours_connus": 27,
     "jours_total": 31,
     "definitif": false
    }
@@ -410,8 +410,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 232.6287,
-    "jours_connus": 24,
+    "valeur": 219.1068,
+    "jours_connus": 27,
     "jours_total": 31,
     "definitif": false
    }
@@ -512,8 +512,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 206.1594,
-    "jours_connus": 85,
+    "valeur": 202.1169,
+    "jours_connus": 88,
     "jours_total": 92,
     "definitif": false,
     "periode": "trimestre"
