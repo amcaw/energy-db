@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-27T12:08:14+00:00",
+ "genere_le": "2026-12-28T14:54:00+00:00",
  "unite": "EUR/MWh",
  "indices": {
   "Endex 101": {
@@ -340,8 +340,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 199.7839,
-    "jours_connus": 27,
+    "valeur": 190.1195,
+    "jours_connus": 29,
     "jours_total": 31,
     "definitif": false
    }
@@ -355,8 +355,8 @@
    "note": "Prix horaires ponderes par le profil RLP0N (somme horaire), moyenne arithmetique de tous les gestionnaires de reseau belges. Aligne sur le Belpex RLP M publie par Luminus.",
    "source": "energy-charts.info + profil Synergrid RLP0N",
    "premier_mois": "2025-10",
-   "dernier_mois": "2026-11",
-   "mois_publies": 14,
+   "dernier_mois": "2026-12",
+   "mois_publies": 15,
    "publie": {
     "2025-10": 77.9001,
     "2025-11": 89.4278,
@@ -371,14 +371,8 @@
     "2026-08": 134.9339,
     "2026-09": 164.4231,
     "2026-10": 170.3391,
-    "2026-11": 239.5339
-   },
-   "estime": {
-    "mois": "2026-12",
-    "valeur": 203.8758,
-    "jours_connus": 27,
-    "jours_total": 31,
-    "definitif": false
+    "2026-11": 239.5339,
+    "2026-12": 194.2709
    }
   },
   "Epex DAM SPP": {
@@ -390,8 +384,8 @@
    "note": "Prix quart-horaires ponderes par le profil SPP. C'est le parametre usuel des contrats d'injection photovoltaique.",
    "source": "energy-charts.info + profil Synergrid SPP",
    "premier_mois": "2025-10",
-   "dernier_mois": "2026-11",
-   "mois_publies": 14,
+   "dernier_mois": "2026-12",
+   "mois_publies": 15,
    "publie": {
     "2025-10": 66.1435,
     "2025-11": 78.9417,
@@ -406,14 +400,8 @@
     "2026-08": 79.1084,
     "2026-09": 100.5259,
     "2026-10": 133.5283,
-    "2026-11": 230.8097
-   },
-   "estime": {
-    "mois": "2026-12",
-    "valeur": 219.1068,
-    "jours_connus": 27,
-    "jours_total": 31,
-    "definitif": false
+    "2026-11": 230.8097,
+    "2026-12": 208.7699
    }
   },
   "Epex DAM trimestriel": {
@@ -512,8 +500,8 @@
    },
    "estime": {
     "mois": "2026-12",
-    "valeur": 202.1169,
-    "jours_connus": 88,
+    "valeur": 198.9509,
+    "jours_connus": 90,
     "jours_total": 92,
     "definitif": false,
     "periode": "trimestre"
