@@ -873,3 +873,6 @@ observed_at,energie,mois,indice,valeur,source,sha256
 2026-12-28T14:53:11+00:00,electricite,2026-12,Epex DAM RLP,194.2709,EPEX day-ahead BE (energy-charts.info) pondere par le profil Synergrid,
 2026-12-28T14:53:11+00:00,electricite,2026-12,Epex DAM SPP,208.7699,EPEX day-ahead BE (energy-charts.info) pondere par le profil Synergrid,
 2026-12-30T13:08:10+00:00,gaz,2026-12,TTF DAM,72.9990,"EEX EGSI TTF Day + Weekend, api.eex-group.com/pub/market-data",
+2026-12-31T13:25:54+00:00,electricite,2026-10,Epex DAM trimestriel,196.4975,moyenne trimestrielle des prix journaliers Epex DAM (energy-charts.info),
+2026-12-31T13:25:54+00:00,electricite,2026-11,Epex DAM trimestriel,196.4975,moyenne trimestrielle des prix journaliers Epex DAM (energy-charts.info),
+2026-12-31T13:25:54+00:00,electricite,2026-12,Epex DAM trimestriel,196.4975,moyenne trimestrielle des prix journaliers Epex DAM (energy-charts.info),
