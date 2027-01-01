@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-31T13:32:54+00:00",
+ "genere_le": "2027-01-01T14:06:08+00:00",
  "unite": "EUR/MWh",
  "indices": {
   "Endex 101": {
@@ -254,8 +254,8 @@
    "note": "Moyenne des moyennes journalieres du marche belge de l'electricite. Connue a la fin du mois. C'est l'ancien Belpex.",
    "source": "energy-charts.info (Fraunhofer ISE), recoupe avec SMARD",
    "premier_mois": "2020-04",
-   "dernier_mois": "2026-11",
-   "mois_publies": 80,
+   "dernier_mois": "2026-12",
+   "mois_publies": 81,
    "publie": {
     "2020-04": 14.72,
     "2020-05": 15.39,
@@ -336,12 +336,18 @@
     "2026-08": 129.32,
     "2026-09": 156.41,
     "2026-10": 174.4,
-    "2026-11": 232.86
+    "2026-11": 232.86,
+    "2026-12": 183.4082
+   },
+   "calcule": {
+    "2026-12": {
+     "valeur": 183.4082
+    }
    },
    "estime": {
-    "mois": "2026-12",
-    "valeur": 183.4082,
-    "jours_connus": 31,
+    "mois": "2027-01",
+    "valeur": 90.5213,
+    "jours_connus": 2,
     "jours_total": 31,
     "definitif": false
    }
@@ -500,6 +506,14 @@
     "2026-10": 196.4975,
     "2026-11": 196.4975,
     "2026-12": 196.4975
+   },
+   "estime": {
+    "mois": "2027-01",
+    "valeur": 90.5213,
+    "jours_connus": 2,
+    "jours_total": 90,
+    "definitif": false,
+    "periode": "trimestre"
    }
   },
   "TTF 101 Heren": {
@@ -783,6 +797,14 @@
     "2026-11": 88.933
    },
    "estime": {
+    "mois": "2027-01",
+    "valeur": 62.906,
+    "jours_connus": 1,
+    "jours_total": 31,
+    "definitif": false,
+    "approche": "EEX EGSI TTF Day + Weekend, par jour de livraison"
+   },
+   "estime_precedent": {
     "mois": "2026-12",
     "valeur": 72.999,
     "jours_connus": 30,
@@ -838,6 +860,15 @@
     "2026-09": 63.233
    },
    "estime": {
+    "mois": "2027-01",
+    "valeur": 62.906,
+    "jours_connus": 1,
+    "jours_total": 90,
+    "definitif": false,
+    "periode": "trimestre",
+    "approche": "EEX EGSI TTF Day + Weekend, par jour de livraison"
+   },
+   "estime_precedent": {
     "mois": "2026-12",
     "valeur": 82.6671,
     "jours_connus": 89,
@@ -871,6 +902,13 @@
     "2026-07": 53.0954,
     "2026-08": 61.7261,
     "2026-09": 75.3463
+   },
+   "estime": {
+    "mois": "2027-01",
+    "valeur": 62.906,
+    "jours_connus": 1,
+    "jours_total": 31,
+    "definitif": false
    }
   },
   "TTF DAM RLP Heren": {
@@ -921,7 +959,7 @@
     "2026-10": 88.285,
     "2026-11": 88.6
    },
-   "estime": {
+   "estime_precedent": {
     "mois": "2026-12",
     "valeur": 72.7686,
     "jours_connus": 30,
@@ -1193,6 +1231,13 @@
     "2026-07": 53.0644,
     "2026-08": 61.896,
     "2026-09": 75.3117
+   },
+   "estime": {
+    "mois": "2027-01",
+    "valeur": 62.366,
+    "jours_connus": 1,
+    "jours_total": 31,
+    "definitif": false
    }
   }
  }
